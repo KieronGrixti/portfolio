@@ -9,6 +9,21 @@
         />
         <meta name="theme-color" content="#fafafa" />
         <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+        <!-- Apply the saved (or OS) theme before first paint to avoid a light→dark flash -->
+        <script>
+            try {
+                var saved = JSON.parse(localStorage.getItem('kg-portfolio:ui') || 'null');
+                var mode =
+                    saved && (saved.themeMode === 'light' || saved.themeMode === 'dark')
+                        ? saved.themeMode
+                        : window.matchMedia('(prefers-color-scheme: dark)').matches
+                          ? 'dark'
+                          : 'light';
+                document.documentElement.dataset.theme = mode;
+            } catch (e) {}
+        </script>
+
         <title>Kieron Grixti — Front-end Developer</title>
     </head>
     <body>
