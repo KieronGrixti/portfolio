@@ -1,15 +1,8 @@
-import SkipLink from './components/SkipLink/SkipLink';
+import { RouterProvider } from 'react-router-dom';
+import { router } from './app/router';
 
 const App: React.FC = () => {
-    return (
-        <>
-            <SkipLink />
-            <main id="main" tabIndex={-1} className="container">
-                <h1>Kieron Grixti</h1>
-                <p>Portfolio under construction.</p>
-            </main>
-        </>
-    );
+    return <RouterProvider router={router} />;
 };
 
 export default App;
