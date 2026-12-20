@@ -90,6 +90,7 @@ const Navbar: React.FC = () => {
                     role="dialog"
                     aria-modal="true"
                     aria-label="Menu"
+                    data-lenis-prevent
                 >
                     <div className={styles.mobileTop}>
                         <Logo onClick={closeMenu} />

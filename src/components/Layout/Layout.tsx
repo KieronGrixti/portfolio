@@ -7,10 +7,12 @@ import ErrorBoundary from '../ErrorBoundary/ErrorBoundary';
 import styles from './Layout.module.css';
 import { Outlet, ScrollRestoration, useLocation } from 'react-router-dom';
 import useFocusMainOnRouteChange from '../../hooks/useFocusMainOnRouteChange';
+import useSmoothScroll from '../../hooks/useSmoothScroll';
 
 const Layout: React.FC = () => {
     const location = useLocation();
     useFocusMainOnRouteChange();
+    useSmoothScroll();
 
     return (
         <div className={styles.shell}>
