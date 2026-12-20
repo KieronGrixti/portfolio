@@ -1,0 +1,89 @@
+.fallback {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    max-width: 44rem;
+}
+
+.icon {
+    display: grid;
+    place-items: center;
+    width: 56px;
+    height: 56px;
+    border-radius: 16px;
+    background: var(--soft);
+    color: var(--ink);
+}
+
+.title {
+    font-size: clamp(2.25rem, 1.6rem + 2.6vw, 3.5rem);
+}
+
+.label {
+    color: var(--ink);
+    font-family: var(--font-mono);
+    font-size: var(--fs-sm);
+}
+
+.dot {
+    color: var(--accent);
+}
+
+.text {
+    color: var(--muted);
+    font-size: var(--fs-lg);
+}
+
+.actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+}
+
+.primary,
+.secondary {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.625rem;
+    height: 52px;
+    padding: 0 1.5rem;
+    border-radius: 0.75rem;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.primary {
+    border: 0;
+    background: var(--btn);
+    color: var(--btn-text);
+}
+
+.secondary {
+    border: 1px solid var(--text);
+    color: var(--text);
+}
+
+.secondary:hover {
+    color: var(--text);
+}
+
+.details {
+    padding: 0.875rem 1rem;
+    border: 1px solid var(--line);
+    border-radius: 0.75rem;
+    background: var(--surface);
+}
+
+.details summary {
+    cursor: pointer;
+    font-size: var(--fs-sm);
+    font-weight: 600;
+}
+
+.details pre {
+    margin-top: 0.75rem;
+    color: var(--muted);
+    font-family: var(--font-mono);
+    font-size: 0.8125rem;
+    white-space: pre-wrap;
+}

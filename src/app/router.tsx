@@ -4,11 +4,13 @@ import HomePage from '../features/home/HomePage';
 import ProjectsLayout from '../features/projects/ProjectsLayout';
 import NotFoundPage from '../features/errors/NotFoundPage';
 import { AboutPage, ProjectsPage, ProjectDetailPage, ContactPage } from './lazyPages';
+import RouteErrorPage from '../features/errors/RouteErrorPage';
 
 export const router = createBrowserRouter([
     {
         path: '/',
         element: <Layout />,
+        errorElement: <RouteErrorPage />,
         children: [
             { index: true, element: <HomePage /> },
             { path: 'about', element: <AboutPage /> },

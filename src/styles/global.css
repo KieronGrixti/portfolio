@@ -12,6 +12,7 @@
 
 html {
     -webkit-text-size-adjust: 100%;
+    scrollbar-gutter: stable; /* always reserve scrollbar space so pages don't jump sideways */
 }
 
 body {

@@ -1,23 +1,28 @@
-import { Outlet } from 'react-router-dom';
+import { Suspense } from 'react';
+import { Outlet, useLocation } from 'react-router-dom';
 import SkipLink from '../SkipLink/SkipLink';
 import Navbar from '../Navbar/Navbar';
 import Footer from '../Footer/Footer';
-import styles from './Layout.module.css';
-import { Suspense } from 'react';
 import PageLoader from '../PageLoader/PageLoader';
+import ErrorBoundary from '../ErrorBoundary/ErrorBoundary';
+import styles from './Layout.module.css';
 
 const Layout: React.FC = () => {
+    const location = useLocation();
+
     return (
         <div className={styles.shell}>
             <SkipLink />
             <Navbar />
             {/* TEMP: "container" + padding until Phase 4, when each page adds its own full-width sections */}
             <main id="main" tabIndex={-1} className={`container ${styles.main}`}>
-                {/* While a lazy page's code downloads, show the skeleton.
-                    Navbar and footer stay visible because Suspense is only around the page. */}
-                <Suspense fallback={<PageLoader />}>
-                    <Outlet />
-                </Suspense>
+                {/* key = current path: navigating to another page resets the boundary,
+                    so an error on one page doesn't stick when you click elsewhere */}
+                <ErrorBoundary key={location.pathname}>
+                    <Suspense fallback={<PageLoader />}>
+                        <Outlet />
+                    </Suspense>
+                </ErrorBoundary>
             </main>
             <Footer />
         </div>
