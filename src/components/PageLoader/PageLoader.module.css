@@ -1,0 +1,101 @@
+.loader {
+    display: flex;
+    flex-direction: column;
+    gap: 2.5rem;
+}
+
+/* Thin orange progress bar that slides along the top */
+.bar {
+    position: relative;
+    height: 3px;
+    overflow: hidden;
+    border-radius: 3px;
+    background: var(--line);
+}
+
+.bar::after {
+    content: '';
+    position: absolute;
+    inset: 0 auto 0 0;
+    width: 38%;
+    background: var(--accent);
+    animation: slide 1.1s ease-in-out infinite;
+}
+
+.blocks {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+
+/* Every grey placeholder shape gently pulses */
+.block {
+    border-radius: 0.75rem;
+    background: var(--line);
+    animation: pulse 1.4s ease-in-out infinite;
+}
+
+.label {
+    width: 120px;
+    height: 14px;
+}
+
+.title {
+    width: min(560px, 100%);
+    height: 64px;
+}
+
+.line {
+    width: min(680px, 100%);
+    height: 18px;
+}
+
+.lineShort {
+    width: min(520px, 90%);
+    height: 18px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.5rem;
+    margin-top: 2rem;
+}
+
+.card {
+    height: 260px;
+    border-radius: var(--radius-lg);
+}
+
+@media (max-width: 760px) {
+    .cards {
+        grid-template-columns: 1fr;
+    }
+}
+
+@keyframes slide {
+    from {
+        transform: translateX(-100%);
+    }
+    to {
+        transform: translateX(270%);
+    }
+}
+
+@keyframes pulse {
+    0%,
+    100% {
+        opacity: 1;
+    }
+    50% {
+        opacity: 0.55;
+    }
+}
+
+/* No animation for people who asked their device to reduce motion */
+@media (prefers-reduced-motion: reduce) {
+    .bar::after,
+    .block {
+        animation: none;
+    }
+}
