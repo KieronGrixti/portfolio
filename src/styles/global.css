@@ -87,3 +87,15 @@ a:hover {
     white-space: nowrap;
     border: 0;
 }
+
+/* Keyboard focus: visible orange ring (only for keyboard, not mouse clicks) */
+:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+    border-radius: 4px;
+}
+
+/* Focusable targets like <main tabIndex={-1}> shouldn't show a ring when focused by script */
+[tabindex='-1']:focus {
+    outline: none;
+}

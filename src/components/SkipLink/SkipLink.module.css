@@ -1,0 +1,21 @@
+.skipLink {
+    position: absolute;
+    top: -100px;
+    left: 1rem;
+    z-index: 100;
+    padding: 0.75rem 1.25rem;
+    border-radius: var(--radius-sm);
+    background: var(--btn);
+    color: var(--btn-text);
+    font-weight: 600;
+    text-decoration: none;
+    transition: top var(--transition);
+}
+
+.skipLink:focus {
+    top: 1rem;
+}
+
+.skipLink:hover {
+    color: var(--btn-text);
+}
