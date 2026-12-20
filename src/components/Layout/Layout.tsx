@@ -1,14 +1,16 @@
 import { Suspense } from 'react';
-import { Outlet, useLocation } from 'react-router-dom';
 import SkipLink from '../SkipLink/SkipLink';
 import Navbar from '../Navbar/Navbar';
 import Footer from '../Footer/Footer';
 import PageLoader from '../PageLoader/PageLoader';
 import ErrorBoundary from '../ErrorBoundary/ErrorBoundary';
 import styles from './Layout.module.css';
+import { Outlet, ScrollRestoration, useLocation } from 'react-router-dom';
+import useFocusMainOnRouteChange from '../../hooks/useFocusMainOnRouteChange';
 
 const Layout: React.FC = () => {
     const location = useLocation();
+    useFocusMainOnRouteChange();
 
     return (
         <div className={styles.shell}>
@@ -24,6 +26,7 @@ const Layout: React.FC = () => {
                     </Suspense>
                 </ErrorBoundary>
             </main>
+            <ScrollRestoration />
             <Footer />
         </div>
     );
