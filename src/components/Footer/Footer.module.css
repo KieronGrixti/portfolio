@@ -1,0 +1,32 @@
+.footer {
+    border-top: 1px solid var(--line);
+    background: var(--alt);
+}
+
+.inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding-block: 2rem;
+    color: var(--muted);
+    font-size: var(--fs-sm);
+}
+
+.social {
+    display: flex;
+    gap: 1.25rem;
+    padding: 0;
+    list-style: none;
+}
+
+.social a {
+    text-decoration: none;
+}
+
+@media (max-width: 760px) {
+    .inner {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}

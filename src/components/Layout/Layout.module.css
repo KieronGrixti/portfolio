@@ -1,0 +1,11 @@
+/* Keeps the footer at the bottom even when a page is short */
+.shell {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.main {
+    flex: 1;
+    padding-block: var(--section-y);
+}

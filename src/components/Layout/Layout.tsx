@@ -1,30 +1,20 @@
-import { NavLink, Outlet } from 'react-router-dom';
+import { Outlet } from 'react-router-dom';
 import SkipLink from '../SkipLink/SkipLink';
+import Navbar from '../Navbar/Navbar';
+import Footer from '../Footer/Footer';
+import styles from './Layout.module.css';
 
-/*
- * Shell around every page: skip link, header with navigation, the current
- * page (rendered by <Outlet />), and footer. NavLink automatically adds
- * aria-current="page" to the link for the page you're on.
- */
 const Layout: React.FC = () => {
     return (
-        <>
+        <div className={styles.shell}>
             <SkipLink />
-            <header>
-                <nav aria-label="Main">
-                    <NavLink to="/" end>
-                        Home
-                    </NavLink>{' '}
-                    <NavLink to="/about">About</NavLink>{' '}
-                    <NavLink to="/projects">Projects</NavLink>{' '}
-                    <NavLink to="/contact">Contact</NavLink>
-                </nav>
-            </header>
-            <main id="main" tabIndex={-1} className="container">
+            <Navbar />
+            {/* TEMP: "container" + padding until Phase 4, when each page adds its own full-width sections */}
+            <main id="main" tabIndex={-1} className={`container ${styles.main}`}>
                 <Outlet />
             </main>
-            <footer>© 2026 Kieron Grixti</footer>
-        </>
+            <Footer />
+        </div>
     );
 };
 
