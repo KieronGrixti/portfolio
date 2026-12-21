@@ -10,11 +10,11 @@ const Footer: React.FC = () => {
                 <ul className={styles.social}>
                     <li>
                         <a
-                            href="https://github.com/KieronGrixti"
+                            href="https://github.com/KieronGrixti/portfolio"
                             target="_blank"
                             rel="noopener noreferrer"
                         >
-                            GitHub
+                            View source
                         </a>
                     </li>
                     {/* TODO (Phase 0 content): replace with your real LinkedIn URL and email */}

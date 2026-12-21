@@ -40,7 +40,7 @@
         "title": "Tournament of Elements",
         "type": "web",
         "typeLabel": "WEB · REACT",
-        "year": 2025,
+        "year": 2026,
         "featured": true,
         "summary": "Landing page for a fictional elemental fighting game.",
         "description": "[Two or three sentences about the game landing page and what it showcases.]",
@@ -188,31 +188,6 @@
                 "body": "Misclassification under different lighting was fixed by retraining with images from varied angles and light; a faulty DHT11 sensor was diagnosed with an isolated test script and replaced."
             },
             { "heading": "What I learnt", "body": "[One or two takeaways.]" }
-        ]
-    },
-    {
-        "id": "portfolio",
-        "title": "This Portfolio",
-        "type": "web",
-        "typeLabel": "WEB · REACT",
-        "year": 2026,
-        "featured": false,
-        "summary": "Routing, Redux Toolkit, tests and Storybook in one site.",
-        "description": "The site you're on: a React and TypeScript single-page app with Redux Toolkit state, lazy-loaded routes, a component library in Storybook, and automated tests.",
-        "role": "Solo developer and designer",
-        "timeline": "December 2026",
-        "team": "Solo",
-        "stack": ["React", "TypeScript", "Redux Toolkit", "React Router", "Storybook", "Vitest"],
-        "links": [
-            { "label": "Live site", "url": "https://portfolio-indol-five-69.vercel.app", "kind": "live" },
-            { "label": "Source code", "url": "https://github.com/KieronGrixti/portfolio", "kind": "source" }
-        ],
-        "thumbnail": null,
-        "sections": [
-            { "heading": "Overview", "body": "[Why you built it and what it demonstrates.]" },
-            { "heading": "How it was built", "body": "[Architecture summary; finish this at the end.]" },
-            { "heading": "Challenges & solutions", "body": "[Fill in at the end.]" },
-            { "heading": "What I learnt", "body": "[Fill in at the end.]" }
         ]
     }
 ]
