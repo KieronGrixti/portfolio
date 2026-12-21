@@ -3,12 +3,14 @@
 import { configureStore } from '@reduxjs/toolkit';
 import uiReducer, { loadUiState, UI_STORAGE_KEY } from '../features/theme/uiSlice';
 import { saveToStorage } from '../utils/storage';
+import projectsReducer from '../features/projects/projectsSlice';
 
 // configureStore sets up sensible defaults: Redux DevTools support,
 // the thunk middleware (for async logic later), and dev-only mistake checks.
 export const store = configureStore({
     reducer: {
         ui: uiReducer,
+        projects: projectsReducer,
         // projects and contact slices are added in the next steps
     },
     // Start from the visitor's saved preferences (or OS theme on a first visit)

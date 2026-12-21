@@ -1,17 +1,28 @@
 import { Link } from 'react-router-dom';
+import { useAppSelector } from '../../app/hooks';
+import PageLoader from '../../components/PageLoader/PageLoader';
+import ErrorFallback from '../errors/ErrorFallback';
+import useLoadProjects from './useLoadProjects';
+import { selectFilteredProjects, selectProjectsError } from './projectsSelectors';
 
-// Temporary links to test the dynamic route; replaced by the real gallery in Phase 4.
+// Temporary list to prove the data flow; the real gallery is built in Phase 4.
 const ProjectsPage: React.FC = () => {
+    const status = useLoadProjects();
+    const error = useAppSelector(selectProjectsError);
+    const projects = useAppSelector(selectFilteredProjects);
+
+    if (status === 'idle' || status === 'loading') return <PageLoader />;
+    if (status === 'failed') return <ErrorFallback error={error} />;
+
     return (
         <>
             <h1>Projects</h1>
             <ul>
-                <li>
-                    <Link to="/projects/hot-wheels-store">Hot Wheels Store</Link>
-                </li>
-                <li>
-                    <Link to="/projects/game-vault">Game Vault</Link>
-                </li>
+                {projects.map((project) => (
+                    <li key={project.id}>
+                        <Link to={`/projects/${project.id}`}>{project.title}</Link> ({project.year})
+                    </li>
+                ))}
             </ul>
         </>
     );
