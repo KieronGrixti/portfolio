@@ -1,0 +1,218 @@
+[
+    {
+        "id": "hot-wheels-store",
+        "title": "Hot Wheels Store",
+        "type": "web",
+        "typeLabel": "WEB · NEXT.JS",
+        "year": 2026,
+        "featured": true,
+        "summary": "A die-cast car shop with filtering, product pages and a cart.",
+        "description": "An online store for Hot Wheels cars built with Next.js and TypeScript, with a filterable shop, product detail pages with colour swatches, and a cart with toast notifications. End-to-end tested with Playwright.",
+        "role": "Solo developer",
+        "timeline": "[e.g. 4 weeks, 2026]",
+        "team": "Solo",
+        "stack": ["Next.js", "React", "TypeScript", "Tailwind CSS", "Playwright"],
+        "links": [
+            { "label": "Live site", "url": "[live URL]", "kind": "live" },
+            { "label": "Source code", "url": "[GitHub URL]", "kind": "source" }
+        ],
+        "thumbnail": null,
+        "sections": [
+            {
+                "heading": "Overview",
+                "body": "[What the store is for and who it's aimed at.]"
+            },
+            {
+                "heading": "How it was built",
+                "body": "Built with the Next.js App Router, using a shared cart context and typed product data.",
+                "bullets": [
+                    "Shop page with filtering and dynamic product routes (/shop/[id])",
+                    "Cart state shared across pages with React Context",
+                    "Playwright end-to-end tests covering filtering and the cart flow"
+                ]
+            },
+            { "heading": "Challenges & solutions", "body": "[The hardest problem and how you solved it.]" },
+            { "heading": "What I learnt", "body": "[One or two takeaways.]" }
+        ]
+    },
+    {
+        "id": "tournament-of-elements",
+        "title": "Tournament of Elements",
+        "type": "web",
+        "typeLabel": "WEB · REACT",
+        "year": 2025,
+        "featured": true,
+        "summary": "Landing page for a fictional elemental fighting game.",
+        "description": "[Two or three sentences about the game landing page and what it showcases.]",
+        "role": "[Your part of the work]",
+        "timeline": "[timeline]",
+        "team": "Team of 2",
+        "stack": ["React", "[other tools]"],
+        "links": [
+            { "label": "Live site", "url": "[live URL]", "kind": "live" },
+            { "label": "Source code", "url": "[GitHub URL]", "kind": "source" }
+        ],
+        "thumbnail": null,
+        "sections": [
+            { "heading": "Overview", "body": "[What the landing page presents.]" },
+            { "heading": "How it was built", "body": "[Structure, components and your contributions.]" },
+            { "heading": "Challenges & solutions", "body": "[The hardest problem and how you solved it.]" },
+            { "heading": "What I learnt", "body": "[One or two takeaways, including working in a pair.]" }
+        ]
+    },
+    {
+        "id": "game-vault",
+        "title": "The Game Vault",
+        "type": "web",
+        "typeLabel": "WEB · VUE",
+        "year": 2026,
+        "featured": true,
+        "summary": "A store for second-hand games and consoles, with accounts and an admin panel.",
+        "description": "A Vue 3 shop for pre-owned games and consoles. Visitors can browse, register and check out; an admin page manages stock and orders in real time through Firebase.",
+        "role": "Solo developer",
+        "timeline": "[timeline]",
+        "team": "Solo",
+        "stack": ["Vue 3", "Pinia", "Vue Router", "Tailwind CSS", "Firebase", "Vuelidate", "Axios"],
+        "links": [
+            { "label": "Live site", "url": "https://the-game-vault-dd91c.web.app", "kind": "live" },
+            { "label": "Source code", "url": "[GitHub URL]", "kind": "source" }
+        ],
+        "thumbnail": null,
+        "sections": [
+            { "heading": "Overview", "body": "[Who the shop is for and what it offers.]" },
+            {
+                "heading": "How it was built",
+                "body": "Vue 3 with Pinia stores for auth, cart and products, backed by Firestore and Firebase Authentication.",
+                "bullets": [
+                    "Real-time product and order lists with Firestore listeners",
+                    "Login and registration with Vuelidate form validation",
+                    "Extra game details pulled from a public PlayStation games API with Axios"
+                ]
+            },
+            { "heading": "Challenges & solutions", "body": "[The hardest problem and how you solved it.]" },
+            { "heading": "What I learnt", "body": "[One or two takeaways.]" }
+        ]
+    },
+    {
+        "id": "jersey-shop",
+        "title": "Football Jersey Shop",
+        "type": "web",
+        "typeLabel": "WEB · VUE",
+        "year": 2025,
+        "featured": false,
+        "summary": "An online shop for football jerseys with a cart and checkout.",
+        "description": "[Two or three sentences about the jersey shop.]",
+        "role": "Solo developer",
+        "timeline": "[timeline]",
+        "team": "Solo",
+        "stack": ["Vue 3", "Vite", "Firebase"],
+        "links": [
+            { "label": "Live site", "url": "[live URL]", "kind": "live" },
+            { "label": "Source code", "url": "[GitHub URL]", "kind": "source" }
+        ],
+        "thumbnail": null,
+        "sections": [
+            { "heading": "Overview", "body": "[What the shop offers.]" },
+            { "heading": "How it was built", "body": "[Components, cart store and Firestore products.]" },
+            { "heading": "Challenges & solutions", "body": "[The hardest problem and how you solved it.]" },
+            { "heading": "What I learnt", "body": "[One or two takeaways.]" }
+        ]
+    },
+    {
+        "id": "solestyle",
+        "title": "SoleStyle",
+        "type": "design",
+        "typeLabel": "DESIGN · FIGMA",
+        "year": 2025,
+        "featured": false,
+        "summary": "A Figma prototype for an online shoe shop.",
+        "description": "[Two or three sentences about the design goals and the prototype.]",
+        "role": "UI/UX designer",
+        "timeline": "[timeline]",
+        "team": "Solo",
+        "stack": ["Figma", "Prototyping"],
+        "links": [
+            {
+                "label": "Figma prototype",
+                "url": "https://www.figma.com/proto/yMttF6UiHjYHkc7bc1g5yf/SoleStyle",
+                "kind": "figma"
+            }
+        ],
+        "thumbnail": null,
+        "sections": [
+            { "heading": "Overview", "body": "[The brief and the users it targets.]" },
+            { "heading": "Design process", "body": "[Research, wireframes, visual design, prototyping.]" },
+            { "heading": "Challenges & solutions", "body": "[A design problem and how you solved it.]" },
+            { "heading": "What I learnt", "body": "[One or two takeaways.]" }
+        ]
+    },
+    {
+        "id": "smart-clothes-folding",
+        "title": "Smart Clothes Folding System",
+        "type": "iot",
+        "typeLabel": "IOT · RASPBERRY PI",
+        "year": 2026,
+        "featured": false,
+        "summary": "A Raspberry Pi machine that recognises and folds clothes, with a live dashboard.",
+        "description": "A low-cost IoT system that identifies clothing with a trained image model, checks humidity before folding, folds with servo motors and syncs every fold to a Firebase-backed web dashboard with weather and calendar-based outfit suggestions.",
+        "role": "Solo developer and maker",
+        "timeline": "[timeline]",
+        "team": "Solo",
+        "stack": ["Raspberry Pi 4B", "Python", "TensorFlow/Keras", "OpenCV", "MQTT", "Firebase", "Chart.js"],
+        "links": [
+            { "label": "Project report (PDF)", "url": "[report PDF path]", "kind": "pdf" },
+            {
+                "label": "Dashboard (needs the device running for live data)",
+                "url": "https://smartclothessystem.web.app",
+                "kind": "live"
+            }
+        ],
+        "thumbnail": null,
+        "sections": [
+            {
+                "heading": "Overview",
+                "body": "Folding laundry is repetitive and easy to put off. This system automates it for students and small households, and helps prepare outfits for upcoming events."
+            },
+            {
+                "heading": "How it was built",
+                "body": "A Raspberry Pi 4B reads the sensors, classifies the clothing and drives three MG995 servos; a PC service relays fold events to Firebase.",
+                "bullets": [
+                    "Camera + trained model recognises four clothing types",
+                    "DHT11 humidity check prevents folding damp clothes",
+                    "MQTT messages to a PC client, which writes to Firebase Realtime Database",
+                    "Dashboard with Chart.js history, OpenWeatherMap and Google Calendar recommendations"
+                ]
+            },
+            {
+                "heading": "Challenges & solutions",
+                "body": "Misclassification under different lighting was fixed by retraining with images from varied angles and light; a faulty DHT11 sensor was diagnosed with an isolated test script and replaced."
+            },
+            { "heading": "What I learnt", "body": "[One or two takeaways.]" }
+        ]
+    },
+    {
+        "id": "portfolio",
+        "title": "This Portfolio",
+        "type": "web",
+        "typeLabel": "WEB · REACT",
+        "year": 2026,
+        "featured": false,
+        "summary": "Routing, Redux Toolkit, tests and Storybook in one site.",
+        "description": "The site you're on: a React and TypeScript single-page app with Redux Toolkit state, lazy-loaded routes, a component library in Storybook, and automated tests.",
+        "role": "Solo developer and designer",
+        "timeline": "December 2026",
+        "team": "Solo",
+        "stack": ["React", "TypeScript", "Redux Toolkit", "React Router", "Storybook", "Vitest"],
+        "links": [
+            { "label": "Live site", "url": "https://portfolio-indol-five-69.vercel.app", "kind": "live" },
+            { "label": "Source code", "url": "https://github.com/KieronGrixti/portfolio", "kind": "source" }
+        ],
+        "thumbnail": null,
+        "sections": [
+            { "heading": "Overview", "body": "[Why you built it and what it demonstrates.]" },
+            { "heading": "How it was built", "body": "[Architecture summary; finish this at the end.]" },
+            { "heading": "Challenges & solutions", "body": "[Fill in at the end.]" },
+            { "heading": "What I learnt", "body": "[Fill in at the end.]" }
+        ]
+    }
+]
