@@ -24,16 +24,31 @@ const ProjectDetailPage: React.FC = () => {
         };
     }, [projectId, dispatch]);
 
+    // PageLoader already includes the .page wrapper
     if (status === 'idle' || status === 'loading') return <PageLoader />;
-    if (status === 'failed') return <ErrorFallback error={error} />;
-    if (!project) return <ProjectNotFound projectId={projectId} />;
 
-    // Placeholder output: the full detail layout is built in Phase 4
+    if (status === 'failed') {
+        return (
+            <div className="page">
+                <ErrorFallback error={error} />
+            </div>
+        );
+    }
+
+    if (!project) {
+        return (
+            <div className="page">
+                <ProjectNotFound projectId={projectId} />
+            </div>
+        );
+    }
+
+    // Placeholder output: the full detail layout is built later in Phase 4
     return (
-        <>
+        <div className="page">
             <h1>{project.title}</h1>
             <p>{project.description}</p>
-        </>
+        </div>
     );
 };
 

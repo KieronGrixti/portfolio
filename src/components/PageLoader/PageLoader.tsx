@@ -7,7 +7,7 @@ import styles from './PageLoader.module.css';
  */
 const PageLoader: React.FC = () => {
     return (
-        <div className={styles.loader} role="status" aria-busy="true">
+        <div className={`page ${styles.loader}`} role="status" aria-busy="true">
             <span className="srOnly">Loading page…</span>
             <div className={styles.bar} aria-hidden="true" />
             <div className={styles.blocks} aria-hidden="true">

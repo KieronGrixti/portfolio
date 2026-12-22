@@ -77,6 +77,15 @@ a:hover {
     padding-inline: var(--gutter);
 }
 
+/* Simple pages: centred container with vertical breathing room.
+   Pages with full-width bands (Home, About...) use their own <section>s instead. */
+.page {
+    width: 100%;
+    max-width: var(--container);
+    margin-inline: auto;
+    padding: var(--section-y) var(--gutter);
+}
+
 /* Hidden visually but still read by screen readers */
 .srOnly {
     position: absolute;

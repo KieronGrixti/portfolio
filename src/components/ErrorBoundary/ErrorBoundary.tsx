@@ -31,7 +31,11 @@ class ErrorBoundary extends Component<ErrorBoundaryProps, ErrorBoundaryState> {
 
     render() {
         if (this.state.error) {
-            return <ErrorFallback error={this.state.error} />;
+            return (
+                <div className="page">
+                    <ErrorFallback error={this.state.error} />
+                </div>
+            );
         }
         return this.props.children;
     }

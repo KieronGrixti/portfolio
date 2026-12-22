@@ -1,0 +1,61 @@
+import { Link } from 'react-router-dom';
+import Tag from '../../../components/Tag/Tag';
+import type { Project } from '../../../types/project';
+import styles from './ProjectCard.module.css';
+
+interface ProjectCardProps {
+    project: Project;
+    headingLevel?: 'h2' | 'h3'; // h3 on Home (under a section h2), h2 in the gallery
+}
+
+/*
+ * Presentational card: receives a project through props and knows nothing about Redux.
+ * The title link is stretched over the whole card (see .link::after in the CSS),
+ * so the card is fully clickable but there is only one link for screen readers.
+ */
+const ProjectCard: React.FC<ProjectCardProps> = ({ project, headingLevel = 'h3' }) => {
+    const Heading = headingLevel;
+
+    return (
+        <article className={styles.card}>
+            <div className={styles.media}>
+                {project.thumbnail ? (
+                    <img
+                        src={project.thumbnail}
+                        alt="" // decorative here: the title already names the project
+                        width={640}
+                        height={400}
+                        loading="lazy"
+                        className={styles.image}
+                    />
+                ) : (
+                    <div className={styles.placeholder} aria-hidden="true">
+                        <span className={styles.square} />
+                        <span className={styles.circle} />
+                    </div>
+                )}
+            </div>
+
+            <div className={styles.body}>
+                <p className={styles.meta}>
+                    {project.typeLabel} · {project.year}
+                </p>
+                <Heading className={styles.title}>
+                    <Link to={`/projects/${project.id}`} className={styles.link}>
+                        {project.title}
+                    </Link>
+                </Heading>
+                <p className={styles.summary}>{project.summary}</p>
+                <ul className={styles.tags} aria-label="Built with">
+                    {project.stack.slice(0, 3).map((tech) => (
+                        <li key={tech}>
+                            <Tag>{tech}</Tag>
+                        </li>
+                    ))}
+                </ul>
+            </div>
+        </article>
+    );
+};
+
+export default ProjectCard;

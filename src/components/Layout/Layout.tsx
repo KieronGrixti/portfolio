@@ -18,8 +18,7 @@ const Layout: React.FC = () => {
         <div className={styles.shell}>
             <SkipLink />
             <Navbar />
-            {/* TEMP: "container" + padding until Phase 4, when each page adds its own full-width sections */}
-            <main id="main" tabIndex={-1} className={`container ${styles.main}`}>
+            <main id="main" tabIndex={-1} className={styles.main}>
                 {/* key = current path: navigating to another page resets the boundary,
                     so an error on one page doesn't stick when you click elsewhere */}
                 <ErrorBoundary key={location.pathname}>
