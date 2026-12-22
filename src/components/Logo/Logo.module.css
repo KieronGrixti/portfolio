@@ -72,6 +72,7 @@
     font-weight: 700;
     line-height: 1.1;
     letter-spacing: -0.01em;
+    white-space: nowrap;
 }
 
 .surname {
@@ -82,6 +83,7 @@
     font-family: var(--font-mono);
     font-size: 0.6875rem;
     color: var(--ink);
+    white-space: nowrap;
 }
 
 @media (prefers-reduced-motion: reduce) {

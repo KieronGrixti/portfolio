@@ -92,6 +92,25 @@
     display: grid;
 }
 
+/* Tablets: Resume becomes icon-only to make room. The label is still
+   read by screen readers, just visually hidden. */
+@media (max-width: 1024px) {
+    .resume {
+        justify-content: center;
+        width: 44px;
+        padding: 0;
+    }
+
+    .resumeLabel {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        overflow: hidden;
+        clip: rect(0 0 0 0);
+        white-space: nowrap;
+    }
+}
+
 /* Phones and small tablets: hide desktop links + resume, show the menu button */
 @media (max-width: 760px) {
     .links,
