@@ -1,0 +1,111 @@
+.notFound {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 3rem;
+    min-height: 60vh;
+    padding-block: var(--section-y);
+}
+
+.text {
+    display: flex;
+    flex: 1 1 520px;
+    flex-direction: column;
+    gap: 1.25rem;
+    max-width: 36rem;
+}
+
+.eyebrow {
+    color: var(--ink);
+    font-family: var(--font-mono);
+    font-size: var(--fs-sm);
+}
+
+.title {
+    font-size: clamp(2.5rem, 1.6rem + 3.6vw, 4.5rem);
+    letter-spacing: -0.03em;
+}
+
+.dot {
+    color: var(--accent);
+}
+
+.description {
+    color: var(--muted);
+    font-size: var(--fs-lg);
+}
+
+.actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-top: 0.5rem;
+}
+
+/* Big "4 ◎ 4" */
+.visual {
+    display: flex;
+    flex: 0 0 auto;
+    align-items: center;
+    gap: 1.125rem;
+    font-family: var(--font-heading);
+    font-size: clamp(7rem, 4rem + 8vw, 11rem);
+    font-weight: 700;
+    line-height: 1;
+}
+
+.zero {
+    position: relative;
+    display: grid;
+    place-items: center;
+    width: 0.85em;
+    height: 0.85em;
+    border: 3px solid var(--text);
+    border-radius: 50%;
+    animation: orbit 4s linear infinite; /* the ring turns, carrying the dot around */
+}
+
+/* Sits near the top edge of the ring, so the rotation reads as an orbit */
+.zeroDot {
+    position: absolute;
+    top: 10%;
+    left: 50%;
+    width: 0.22em;
+    height: 0.22em;
+    border-radius: 50%;
+    background: var(--accent);
+    translate: -50% 0;
+}
+
+@keyframes orbit {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* Reduced motion: no orbit, the dot rests in the centre */
+@media (prefers-reduced-motion: reduce) {
+    .zero {
+        animation: none;
+    }
+
+    .zeroDot {
+        top: 50%;
+        width: 0.32em;
+        height: 0.32em;
+        translate: -50% -50%;
+    }
+}
+
+/* Tablets and phones: drop the big visual, keep the message */
+@media (max-width: 900px) {
+    .visual {
+        display: none;
+    }
+}
+
+@media (max-width: 640px) {
+    .actions > * {
+        flex: 1 1 auto;
+    }
+}
