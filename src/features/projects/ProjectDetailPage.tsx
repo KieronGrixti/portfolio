@@ -3,11 +3,17 @@ import { useParams } from 'react-router-dom';
 import { useAppDispatch, useAppSelector } from '../../app/hooks';
 import PageLoader from '../../components/PageLoader/PageLoader';
 import ErrorFallback from '../errors/ErrorFallback';
+import ProjectDetail from './ProjectDetail/ProjectDetail';
 import ProjectNotFound from './ProjectNotFound';
 import useLoadProjects from './useLoadProjects';
 import { projectSelected } from './projectsSlice';
-import { selectProjectById, selectProjectsError } from './projectsSelectors';
+import {
+    selectAdjacentProjects,
+    selectProjectById,
+    selectProjectsError,
+} from './projectsSelectors';
 
+// CONTAINER: loads data, handles loading / error / not-found, and passes one project down.
 const ProjectDetailPage: React.FC = () => {
     // Reads the :projectId part of the URL, e.g. /projects/game-vault → "game-vault"
     const { projectId = '' } = useParams<{ projectId: string }>();
@@ -15,6 +21,7 @@ const ProjectDetailPage: React.FC = () => {
     const status = useLoadProjects();
     const error = useAppSelector(selectProjectsError);
     const project = useAppSelector((state) => selectProjectById(state, projectId));
+    const { previous, next } = useAppSelector((state) => selectAdjacentProjects(state, projectId));
 
     // Remember which project is open; clear it when leaving the page
     useEffect(() => {
@@ -38,17 +45,17 @@ const ProjectDetailPage: React.FC = () => {
     if (!project) {
         return (
             <div className="page">
+                <title>Project not found · Kieron Grixti</title>
                 <ProjectNotFound projectId={projectId} />
             </div>
         );
     }
 
-    // Placeholder output: the full detail layout is built later in Phase 4
     return (
-        <div className="page">
-            <h1>{project.title}</h1>
-            <p>{project.description}</p>
-        </div>
+        <>
+            <title>{`${project.title} · Kieron Grixti`}</title>
+            <ProjectDetail project={project} previous={previous} next={next} />
+        </>
     );
 };
 

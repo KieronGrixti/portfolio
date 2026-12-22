@@ -64,7 +64,8 @@ const Navbar: React.FC = () => {
 
                     <div className={styles.actions}>
                         <a href="/resume.pdf" download className={styles.resume}>
-                            Resume <DownloadRoundedIcon fontSize="small" />
+                            <span className={styles.resumeLabel}>Resume</span>
+                            <DownloadRoundedIcon fontSize="small" />
                         </a>
                         <ThemeToggle />
                         <button

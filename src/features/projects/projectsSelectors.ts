@@ -61,3 +61,15 @@ export const selectProjectTypeCounts = createSelector([selectAllProjects], (proj
     });
     return counts;
 });
+
+// The projects before and after this one (in projects.json order), for the prev/next links
+export const selectAdjacentProjects = createSelector(
+    [selectAllProjects, (_state: RootState, projectId: string) => projectId],
+    (projects, projectId) => {
+        const index = projects.findIndex((project) => project.id === projectId);
+        return {
+            previous: index > 0 ? projects[index - 1] : null,
+            next: index >= 0 && index < projects.length - 1 ? projects[index + 1] : null,
+        };
+    },
+);
