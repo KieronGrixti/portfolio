@@ -62,7 +62,7 @@ const Button: React.FC<ButtonProps> = (props) => {
         <>
             {startIcon}
             <span>{children}</span>
-            {endIcon}
+            {endIcon && <span className={styles.endIcon}>{endIcon}</span>}
         </>
     );
 

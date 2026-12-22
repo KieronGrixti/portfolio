@@ -16,11 +16,15 @@ const ThemeToggle: React.FC = () => {
             onClick={() => dispatch(themeToggled())}
             aria-label={isDark ? 'Switch to light mode' : 'Switch to dark mode'}
         >
-            {isDark ? (
-                <LightModeOutlinedIcon fontSize="small" />
-            ) : (
-                <DarkModeOutlinedIcon fontSize="small" />
-            )}
+            {/* key changes with the theme, so React swaps the element and the spin-in replays */}
+            <span key={themeMode} className={styles.icon}>
+                {isDark ? (
+                    <LightModeOutlinedIcon fontSize="small" />
+                ) : (
+                    <DarkModeOutlinedIcon fontSize="small" />
+                )}
+            </span>
+
         </button>
     );
 };

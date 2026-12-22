@@ -24,6 +24,7 @@
 }
 
 .link {
+    position: relative;
     display: block;
     padding: 0.625rem 0.875rem;
     border-radius: var(--radius-sm);
@@ -34,17 +35,39 @@
     transition: color var(--transition);
 }
 
+/* The orange bar: hidden (scaled to 0 width) until hover or active */
+.link::after {
+    content: '';
+    position: absolute;
+    right: 0.875rem;
+    bottom: 2px;
+    left: 0.875rem;
+    height: 2px;
+    border-radius: 2px;
+    background: var(--accent);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 220ms ease;
+}
+
 .link:hover {
     color: var(--text);
+}
+
+.link:hover::after,
+.active::after {
+    transform: scaleX(1);
 }
 
 .active {
     color: var(--text);
     font-weight: 600;
-    text-decoration: underline;
-    text-decoration-color: var(--accent);
-    text-decoration-thickness: 2px;
-    text-underline-offset: 8px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .link::after {
+        transition: none;
+    }
 }
 
 .actions {
