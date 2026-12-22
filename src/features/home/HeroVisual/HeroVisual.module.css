@@ -1,0 +1,139 @@
+.visual {
+    display: flex;
+    flex: 0 0 auto;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 0.875rem;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 104px);
+    grid-template-rows: repeat(3, 104px);
+    gap: 14px;
+}
+
+.tile {
+    transition: transform 400ms cubic-bezier(0.34, 1.56, 0.64, 1); /* slight springy overshoot */
+}
+
+.ring {
+    border: 2px solid var(--text);
+    border-radius: 50%;
+}
+
+.orangeSquare {
+    border-radius: 24px;
+    background: var(--accent);
+    transform: rotate(-8deg);
+}
+
+.quarter {
+    border-top-left-radius: 104px;
+    background: var(--text);
+}
+
+.dots {
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    background-image: radial-gradient(var(--muted) 1.5px, transparent 1.5px);
+    background-size: 16px 16px;
+}
+
+.orangeCircle {
+    border-radius: 50%;
+    background: var(--accent);
+}
+
+.halfWrap {
+    display: flex;
+    align-items: flex-end;
+}
+
+.half {
+    width: 104px;
+    height: 52px;
+    border-radius: 0 0 52px 52px;
+    background: var(--text);
+}
+
+.outlineSquare {
+    border: 2px solid var(--text);
+    border-radius: 20px;
+    transform: rotate(12deg);
+}
+
+.letter {
+    display: grid;
+    place-items: center;
+    border-radius: 20px;
+    background: var(--soft);
+    color: var(--ink);
+    font-family: var(--font-heading);
+    font-size: 3rem;
+    font-weight: 700;
+}
+
+.target {
+    display: grid;
+    place-items: center;
+    border: 2px solid var(--accent);
+    border-radius: 50%;
+}
+
+.targetDot {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background: var(--text);
+}
+
+.caption {
+    color: var(--muted);
+    font-family: var(--font-mono);
+    font-size: 0.8125rem;
+}
+
+/* The drift: each shape moves a little in its own direction on hover */
+@media (hover: hover) {
+    .visual:hover .ring {
+        transform: translate(-6px, -6px);
+    }
+    .visual:hover .orangeSquare {
+        transform: rotate(-18deg) translate(4px, -4px);
+    }
+    .visual:hover .quarter {
+        transform: translate(6px, -6px);
+    }
+    .visual:hover .dots {
+        transform: translateX(-6px);
+    }
+    .visual:hover .orangeCircle {
+        transform: scale(1.08);
+    }
+    .visual:hover .halfWrap {
+        transform: translateX(6px);
+    }
+    .visual:hover .outlineSquare {
+        transform: rotate(24deg) translate(-4px, 4px);
+    }
+    .visual:hover .letter {
+        transform: translateY(6px);
+    }
+    .visual:hover .target {
+        transform: translate(6px, 6px) rotate(20deg);
+    }
+}
+
+/* Only on big screens: the hero gets crowded below this */
+@media (max-width: 900px) {
+    .visual {
+        display: none;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .tile {
+        transition: none;
+    }
+}

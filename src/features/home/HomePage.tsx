@@ -1,32 +1,87 @@
 import ArrowForwardRoundedIcon from '@mui/icons-material/ArrowForwardRounded';
 import Button from '../../components/Button/Button';
+import Marquee from '../../components/Marquee/Marquee';
 import SectionHeading from '../../components/SectionHeading/SectionHeading';
-import Tag from '../../components/Tag/Tag';
+import StatCard from '../../components/StatCard/StatCard';
+import FeaturedProjects from './FeaturedProjects';
+import HeroVisual from './HeroVisual/HeroVisual';
+import { HERO, SKILLS, STATS } from './homeContent';
+import styles from './HomePage.module.css';
+
+const arrow = <ArrowForwardRoundedIcon fontSize="small" />;
 
 const HomePage: React.FC = () => {
     return (
         <>
-            <SectionHeading
-                eyebrow="01 / selected work"
-                title="Featured projects"
-                description="Testing the shared components."
-                action={<Button to="/projects" variant="secondary">All projects</Button>}
-            />
-            <div style={{ display: 'flex', gap: '0.75rem', flexWrap: 'wrap' }}>
-                <Button to="/projects" size="lg" endIcon={<ArrowForwardRoundedIcon fontSize="small" />}>
-                    View projects
-                </Button>
-                <Button href="mailto:test@example.com" variant="secondary" size="lg">
-                    Email me
-                </Button>
-                <Button onClick={() => alert('clicked')}>A real button</Button>
-                <Button disabled>Disabled</Button>
-            </div>
-            <p style={{ marginTop: '1.5rem', display: 'flex', gap: '0.5rem' }}>
-                <Tag>React</Tag>
-                <Tag>TypeScript</Tag>
-                <Tag>Figma</Tag>
-            </p>
+            {/* Hero */}
+            <section className={styles.hero} aria-labelledby="hero-title">
+                <div className={`container ${styles.heroInner}`}>
+                    <div className={styles.heroText}>
+                        <p className={styles.eyebrow}>// hi, I'm</p>
+                        <h1 id="hero-title" className={styles.name}>
+                            Kieron Grixti<span className={styles.dot}>.</span>
+                        </h1>
+                        <p className={styles.role}>{HERO.role}</p>
+                        <p className={styles.bio}>{HERO.bio}</p>
+
+                        <ul className={styles.stats}>
+                            {STATS.map((stat) => (
+                                <li key={stat.label}>
+                                    <StatCard value={stat.value} label={stat.label} />
+                                </li>
+                            ))}
+                        </ul>
+
+                        <div className={styles.actions}>
+                            <Button to="/projects" size="lg" endIcon={arrow}>
+                                View projects
+                            </Button>
+                            <Button to="/contact" size="lg" variant="secondary">
+                                Get in touch
+                            </Button>
+                        </div>
+                    </div>
+
+                    <HeroVisual />
+                </div>
+            </section>
+
+            {/* Skills strip */}
+            <Marquee items={SKILLS} label="Skills" />
+
+            {/* Featured projects on the grey band */}
+            <section className={styles.featured} aria-labelledby="featured-title">
+                <div className="container">
+                    <SectionHeading
+                        id="featured-title"
+                        eyebrow="01 / selected work"
+                        title="Featured projects"
+                        action={
+                            <Button to="/projects" variant="secondary" endIcon={arrow}>
+                                All projects
+                            </Button>
+                        }
+                    />
+                    <FeaturedProjects />
+                </div>
+            </section>
+
+            {/* Contact call to action */}
+            <section className={styles.cta} aria-labelledby="cta-title">
+                <div className="container">
+                    <div className={styles.ctaCard}>
+                        <div className={styles.ctaText}>
+                            <h2 id="cta-title" className={styles.ctaTitle}>
+                                Have a role or project in mind<span className={styles.dot}>?</span>
+                            </h2>
+                            <p>I'm open to internships and freelance front-end work.</p>
+                        </div>
+                        <Button to="/contact" size="lg" endIcon={arrow}>
+                            Let's talk
+                        </Button>
+                    </div>
+                </div>
+            </section>
         </>
     );
 };

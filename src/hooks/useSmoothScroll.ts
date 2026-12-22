@@ -23,7 +23,7 @@ const useSmoothScroll = (): void => {
         const lenis = new Lenis({
             autoRaf: true, // Lenis runs its own animation loop
             anchors: true, // smooth-scroll to #id links
-            lerp: 0.1, // smoothness: lower = floatier, higher = snappier
+            lerp: 0.7, // smoothness: lower = floatier, higher = snappier
         });
 
         // Clean up when the app unmounts (and on StrictMode's double-run in dev)
