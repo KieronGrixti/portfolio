@@ -1,0 +1,86 @@
+.button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.625rem;
+    border: 1px solid transparent;
+    border-radius: 0.75rem;
+    font-weight: 600;
+    line-height: 1;
+    text-decoration: none;
+    white-space: nowrap;
+    transition:
+        background-color var(--transition),
+        border-color var(--transition),
+        color var(--transition),
+        transform var(--transition);
+}
+
+.md {
+    height: 44px;
+    padding: 0 1.125rem;
+    font-size: 0.9375rem;
+}
+
+.lg {
+    height: 52px;
+    padding: 0 1.5rem;
+    font-size: 1rem;
+}
+
+.fullWidth {
+    width: 100%;
+}
+
+/* Primary: solid orange */
+.primary {
+    background: var(--btn);
+    color: var(--btn-text);
+}
+
+.primary:hover {
+    color: var(--btn-text);
+}
+
+/* Secondary: outlined */
+.secondary {
+    border-color: var(--text);
+    background: transparent;
+    color: var(--text);
+}
+
+.secondary:hover {
+    color: var(--text);
+}
+
+/* Hover only on devices that really hover, so it doesn't "stick" after a tap on phones */
+@media (hover: hover) {
+    .primary:hover {
+        background: color-mix(in srgb, var(--btn) 88%, black);
+    }
+
+    .secondary:hover {
+        background: var(--soft);
+    }
+}
+
+.button:active {
+    transform: scale(0.98);
+}
+
+.button:disabled,
+.button[aria-disabled='true'] {
+    cursor: not-allowed;
+    opacity: 0.5;
+    transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .button {
+        transition: none;
+    }
+
+    .button:active {
+        transform: none;
+    }
+}

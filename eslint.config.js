@@ -21,7 +21,20 @@ export default defineConfig([
         languageOptions: {
             globals: globals.browser,
         },
+        rules: {
+            // Allow intentionally unused variables when prefixed with "_" (e.g. props
+            // pulled out of an object only so they don't reach the DOM in Button.tsx)
+            '@typescript-eslint/no-unused-vars': [
+                'error',
+                {
+                    argsIgnorePattern: '^_',
+                    varsIgnorePattern: '^_',
+                    ignoreRestSiblings: true,
+                },
+            ],
+        },
     },
     ...storybook.configs['flat/recommended'],
+    // Must stay last: turns off ESLint rules that would clash with Prettier's formatting
     eslintConfigPrettier,
 ]);
