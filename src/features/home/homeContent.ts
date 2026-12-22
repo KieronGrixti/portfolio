@@ -14,14 +14,20 @@ export const STATS: { value: string; label: string }[] = [
     { value: '[N]', label: 'Years coding' },
 ];
 
-// The 8 words or phrases for the scrolling marquee
+// Skills shown in the scrolling marquee on the Home page
 export const SKILLS: string[] = [
     'Front-end development',
-    'React & TypeScript',
     'UI/UX design',
     'Figma prototyping',
-    'Vue.js',
+    'Wireframing',
     'Accessibility',
-    'Responsive design',
+    'Responsiveness',
+    'Testing',
+    'Firebase',
     'IoT & Raspberry Pi',
+    'Python',
+    'Computer Vision',
+    'Problem solving',
+    'Team collaboration',
+    'Always learning',
 ];

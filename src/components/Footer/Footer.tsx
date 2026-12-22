@@ -1,4 +1,5 @@
 import styles from './Footer.module.css';
+import { CONTACT_LINKS } from '../../features/contact/contactContent';
 
 const Footer: React.FC = () => {
     const year = new Date().getFullYear();
@@ -28,7 +29,7 @@ const Footer: React.FC = () => {
                         </a>
                     </li>
                     <li>
-                        <a href="mailto:your@email.com">Email</a>
+                        <a href={`mailto:${CONTACT_LINKS.email}`}>Email</a>
                     </li>
                 </ul>
             </div>
