@@ -1,5 +1,6 @@
 import { createSelector } from '@reduxjs/toolkit';
 import type { RootState } from '../../app/store';
+import type { ProjectTypeFilter } from './projectsSlice';
 
 // Simple selectors: just read a value from the state
 export const selectAllProjects = (state: RootState) => state.projects.items;
@@ -46,3 +47,17 @@ export const selectProjectById = createSelector(
     [selectAllProjects, (_state: RootState, projectId: string) => projectId],
     (projects, projectId) => projects.find((project) => project.id === projectId),
 );
+
+// How many projects of each type, for the numbers on the filter chips
+export const selectProjectTypeCounts = createSelector([selectAllProjects], (projects) => {
+    const counts: Record<ProjectTypeFilter, number> = {
+        all: projects.length,
+        web: 0,
+        design: 0,
+        iot: 0,
+    };
+    projects.forEach((project) => {
+        counts[project.type] += 1;
+    });
+    return counts;
+});

@@ -18,7 +18,7 @@ const ProjectGrid: React.FC<ProjectGridProps> = ({
         <ul className={layout === 'list' ? styles.list : styles.grid}>
             {projects.map((project) => (
                 <li key={project.id}>
-                    <ProjectCard project={project} headingLevel={headingLevel} />
+                    <ProjectCard project={project} headingLevel={headingLevel} layout={layout} />
                 </li>
             ))}
         </ul>
@@ -40,7 +40,10 @@ export const ProjectGridSkeleton: React.FC<ProjectGridSkeletonProps> = ({ count 
                         <div className={styles.skeletonMedia} />
                         <div className={styles.skeletonBody}>
                             <div className={styles.skeletonLine} style={{ width: '40%' }} />
-                            <div className={styles.skeletonLine} style={{ width: '70%', height: 22 }} />
+                            <div
+                                className={styles.skeletonLine}
+                                style={{ width: '70%', height: 22 }}
+                            />
                             <div className={styles.skeletonLine} style={{ width: '95%' }} />
                         </div>
                     </li>

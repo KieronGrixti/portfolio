@@ -1,0 +1,133 @@
+.toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-bottom: 1rem;
+    padding: 1rem;
+    border: 1px solid var(--line);
+    border-radius: var(--radius-lg);
+    background: var(--surface);
+}
+
+.chips,
+.controls {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.controls {
+    gap: 0.625rem;
+}
+
+/* Search box with the icon inside it */
+.search {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.searchIcon {
+    position: absolute;
+    left: 0.875rem;
+    color: var(--muted);
+    pointer-events: none;
+}
+
+.searchInput {
+    width: 15rem;
+    height: 44px;
+    padding: 0 0.875rem 0 2.5rem;
+    border: 1px solid var(--line);
+    border-radius: var(--radius-sm);
+    background: var(--bg);
+}
+
+.sort {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: var(--muted);
+    font-size: var(--fs-sm);
+}
+
+/* Custom dropdown arrow: the native one can't be positioned, so it's hidden
+   and an icon is placed inside the box instead */
+.selectWrap {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.select {
+    height: 44px;
+    padding: 0 2.5rem 0 1rem;
+    border: 1px solid var(--line);
+    border-radius: var(--radius-sm);
+    background: var(--bg);
+    cursor: pointer;
+    appearance: none; /* hides the browser's own arrow */
+}
+
+.chevron {
+    position: absolute;
+    right: 0.875rem;
+    color: var(--muted);
+    pointer-events: none; /* clicks go through to the select */
+}
+
+.layoutToggle {
+    display: flex;
+    overflow: hidden;
+    border: 1px solid var(--line);
+    border-radius: var(--radius-sm);
+}
+
+.layoutButton {
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 42px;
+    border: 0;
+    background: transparent;
+    color: var(--text);
+}
+
+.layoutButton[aria-pressed='true'] {
+    background: var(--text);
+    color: var(--bg);
+}
+
+/* Phones: everything full width and stacked */
+@media (max-width: 640px) {
+    .toolbar,
+    .controls {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .search,
+    .searchInput {
+        width: 100%;
+    }
+
+    .sort {
+        justify-content: space-between;
+    }
+
+    .selectWrap {
+        flex: 1;
+    }
+
+    .select {
+        width: 100%;
+    }
+
+    /* Grid and list look identical on phones (one column), so the toggle is hidden */
+    .layoutToggle {
+        display: none;
+    }
+}

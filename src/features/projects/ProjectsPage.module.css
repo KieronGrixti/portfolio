@@ -1,0 +1,38 @@
+.intro {
+    padding-block: clamp(2.5rem, 7vw, 5.5rem) clamp(1.5rem, 4vw, 2.5rem);
+}
+
+/* The intro heading's own bottom margin isn't needed here */
+.intro :global(h1) {
+    margin-bottom: 0;
+}
+
+.gallery {
+    padding-block: clamp(2rem, 5vw, 3.5rem) var(--section-y);
+    border-top: 1px solid var(--line);
+    background: var(--alt);
+}
+
+.count {
+    margin-bottom: 1.25rem;
+    color: var(--muted);
+    font-family: var(--font-mono);
+    font-size: 0.8125rem;
+}
+
+.empty {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    padding: 3.5rem 1.5rem;
+    border: 1px dashed var(--line);
+    border-radius: var(--radius-lg);
+    text-align: center;
+}
+
+.emptyTitle {
+    font-family: var(--font-heading);
+    font-size: 1.375rem;
+    font-weight: 700;
+}

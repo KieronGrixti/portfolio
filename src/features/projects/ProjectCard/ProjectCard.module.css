@@ -124,3 +124,16 @@
         transform: none;
     }
 }
+
+/* List view: image left, text right (phones keep the stacked card) */
+@media (min-width: 641px) {
+    .horizontal {
+        flex-direction: row;
+    }
+
+    .horizontal .media {
+        flex: 0 0 280px;
+        min-height: 180px;
+        aspect-ratio: auto;
+    }
+}

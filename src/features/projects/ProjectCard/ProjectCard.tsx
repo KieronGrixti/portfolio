@@ -5,19 +5,21 @@ import styles from './ProjectCard.module.css';
 
 interface ProjectCardProps {
     project: Project;
-    headingLevel?: 'h2' | 'h3'; // h3 on Home (under a section h2), h2 in the gallery
+    headingLevel?: 'h2' | 'h3';
+    layout?: 'grid' | 'list';
 }
 
-/*
- * Presentational card: receives a project through props and knows nothing about Redux.
- * The title link is stretched over the whole card (see .link::after in the CSS),
- * so the card is fully clickable but there is only one link for screen readers.
- */
-const ProjectCard: React.FC<ProjectCardProps> = ({ project, headingLevel = 'h3' }) => {
+const ProjectCard: React.FC<ProjectCardProps> = ({
+    project,
+    headingLevel = 'h3',
+    layout = 'grid',
+}) => {
     const Heading = headingLevel;
 
     return (
-        <article className={styles.card}>
+        <article
+            className={layout === 'list' ? `${styles.card} ${styles.horizontal}` : styles.card}
+        >
             <div className={styles.media}>
                 {project.thumbnail ? (
                     <img
