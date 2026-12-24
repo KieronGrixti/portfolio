@@ -7,26 +7,36 @@ const prefersReducedMotion = () =>
 /*
  * Side effect of the theme state: writes data-theme on <html> (which swaps every
  * CSS variable in tokens.css) and updates the mobile browser bar colour.
- * On a theme CHANGE (not the first load) it briefly adds .theme-transition so
- * colours cross-fade, unless the user prefers reduced motion.
+ *
+ * On a theme CHANGE (not the first load) the swap runs inside a View Transition:
+ * the browser snapshots the old page, applies the new theme, and cross-fades the
+ * whole page at once. (Transitioning `color` on every element instead made nested
+ * text lag behind, because each child fades from its parent's in-between colour.)
+ * Browsers without the API, or users who prefer reduced motion, get an instant swap.
  */
 const useApplyTheme = (): void => {
     const themeMode = useAppSelector((state) => state.ui.themeMode);
     const isFirstRun = useRef(true);
 
     useEffect(() => {
-        const root = document.documentElement;
+        const applyTheme = () => {
+            document.documentElement.dataset.theme = themeMode;
+            document
+                .querySelector('meta[name="theme-color"]')
+                ?.setAttribute('content', themeMode === 'dark' ? '#0b0b0c' : '#fafafa');
+        };
 
-        if (!isFirstRun.current && !prefersReducedMotion()) {
-            root.classList.add('theme-transition');
-            window.setTimeout(() => root.classList.remove('theme-transition'), 400);
-        }
+        const canAnimate =
+            !isFirstRun.current &&
+            !prefersReducedMotion() &&
+            typeof document.startViewTransition === 'function';
         isFirstRun.current = false;
 
-        root.dataset.theme = themeMode;
-        document
-            .querySelector('meta[name="theme-color"]')
-            ?.setAttribute('content', themeMode === 'dark' ? '#0b0b0c' : '#fafafa');
+        if (canAnimate) {
+            document.startViewTransition(applyTheme);
+        } else {
+            applyTheme();
+        }
     }, [themeMode]);
 };
 

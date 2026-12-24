@@ -110,16 +110,8 @@ a:hover {
     outline: none;
 }
 
-/* Theme switch fade: added to <html> for ~0.4s only while the theme changes,
-   so colours cross-fade without slowing down normal hovers the rest of the time */
-html.theme-transition,
-html.theme-transition *,
-html.theme-transition *::before,
-html.theme-transition *::after {
-    transition:
-        background-color 300ms ease,
-        color 300ms ease,
-        border-color 300ms ease,
-        fill 300ms ease !important;
-    transition-delay: 0s !important;
+/* Theme switch: a whole-page cross-fade via the View Transitions API (see useApplyTheme) */
+::view-transition-old(root),
+::view-transition-new(root) {
+    animation-duration: 300ms;
 }
