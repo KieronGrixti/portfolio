@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { NavLink } from 'react-router-dom';
 import DownloadRoundedIcon from '@mui/icons-material/DownloadRounded';
 import MenuRoundedIcon from '@mui/icons-material/MenuRounded';
@@ -20,6 +20,10 @@ const NAV_ITEMS: NavItem[] = [
     { to: '/contact', label: 'Contact' },
 ];
 
+// Everything inside the phone menu that can receive keyboard focus
+const FOCUSABLE_SELECTOR =
+    'a[href], button:not([disabled]), input, select, textarea, [tabindex]:not([tabindex="-1"])';
+
 // NavLink passes isActive, so the current page gets the orange underline
 // (it also sets aria-current="page" for screen readers automatically).
 const desktopLinkClass = ({ isActive }: { isActive: boolean }) =>
@@ -27,14 +31,54 @@ const desktopLinkClass = ({ isActive }: { isActive: boolean }) =>
 
 const Navbar: React.FC = () => {
     const [menuOpen, setMenuOpen] = useState(false);
+    const menuRef = useRef<HTMLDivElement>(null);
+    const burgerRef = useRef<HTMLButtonElement>(null);
+
+    // After choosing a page: just close. Focus then moves to the new page's <main>
+    // (handled by useFocusMainOnRouteChange in the Layout).
     const closeMenu = () => setMenuOpen(false);
 
-    // While the phone menu is open: Escape closes it and the page behind can't scroll
+    // Escape / ✕ button: close AND give focus back to the ☰ button,
+    // so keyboard users continue from where they opened the menu.
+    const closeMenuAndRestoreFocus = () => {
+        setMenuOpen(false);
+        burgerRef.current?.focus();
+    };
+
+    // While the phone menu is open:
+    // - Escape closes it
+    // - Tab / Shift+Tab are trapped inside it (focus wraps around instead of
+    //   escaping to the hidden page behind)
+    // - the page behind can't scroll
     useEffect(() => {
         if (!menuOpen) return;
 
         const handleKeyDown = (event: KeyboardEvent) => {
-            if (event.key === 'Escape') setMenuOpen(false);
+            if (event.key === 'Escape') {
+                setMenuOpen(false);
+                burgerRef.current?.focus();
+                return;
+            }
+
+            if (event.key !== 'Tab' || !menuRef.current) return;
+
+            const focusable = Array.from(
+                menuRef.current.querySelectorAll<HTMLElement>(FOCUSABLE_SELECTOR),
+            );
+            if (focusable.length === 0) return;
+
+            const first = focusable[0];
+            const last = focusable[focusable.length - 1];
+            const active = document.activeElement;
+            const focusIsOutsideMenu = !menuRef.current.contains(active);
+
+            if (event.shiftKey && (active === first || focusIsOutsideMenu)) {
+                event.preventDefault();
+                last.focus();
+            } else if (!event.shiftKey && (active === last || focusIsOutsideMenu)) {
+                event.preventDefault();
+                first.focus();
+            }
         };
 
         document.addEventListener('keydown', handleKeyDown);
@@ -69,6 +113,7 @@ const Navbar: React.FC = () => {
                         </a>
                         <ThemeToggle />
                         <button
+                            ref={burgerRef}
                             type="button"
                             className={styles.burger}
                             aria-label="Open menu"
@@ -86,6 +131,7 @@ const Navbar: React.FC = () => {
                 trap this fixed overlay inside the 72px header bar. */}
             {menuOpen && (
                 <div
+                    ref={menuRef}
                     id="mobile-menu"
                     className={styles.mobileMenu}
                     role="dialog"
@@ -99,7 +145,7 @@ const Navbar: React.FC = () => {
                             type="button"
                             className={styles.iconButton}
                             aria-label="Close menu"
-                            onClick={closeMenu}
+                            onClick={closeMenuAndRestoreFocus}
                             autoFocus
                         >
                             <CloseRoundedIcon />
