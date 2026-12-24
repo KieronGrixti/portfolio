@@ -144,6 +144,10 @@
     .burger {
         display: grid;
     }
+    
+    .nav {
+        gap: 0.75rem;
+    }
 }
 
 /* Full-screen phone menu */

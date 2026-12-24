@@ -92,3 +92,11 @@
         transition: none;
     }
 }
+
+/* Very narrow phones (≤360px): the full logo + buttons don't fit in the header,
+   so show just the KG tiles. The link's aria-label still gives the full name. */
+@media (max-width: 360px) {
+    .text {
+        display: none;
+    }
+}
