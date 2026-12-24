@@ -94,9 +94,15 @@
 }
 
 /* Very narrow phones (≤360px): the full logo + buttons don't fit in the header,
-   so show just the KG tiles. The link's aria-label still gives the full name. */
+   so show just the KG tiles. The text is only visually hidden (not display: none),
+   so it still gives the link its accessible name for screen readers. */
 @media (max-width: 360px) {
     .text {
-        display: none;
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        overflow: hidden;
+        clip-path: inset(50%);
+        white-space: nowrap;
     }
 }

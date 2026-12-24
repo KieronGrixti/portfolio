@@ -7,12 +7,7 @@ interface LogoProps {
 
 const Logo: React.FC<LogoProps> = ({ onClick }) => {
     return (
-        <Link
-            to="/"
-            className={styles.logo}
-            aria-label="Kieron Grixti front-end developer, home"
-            onClick={onClick}
-        >
+        <Link to="/" className={styles.logo} onClick={onClick}>
             <span className={styles.mark} aria-hidden="true">
                 <span className={styles.back} />
                 <span className={styles.front}>KG</span>
