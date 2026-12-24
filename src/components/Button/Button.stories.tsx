@@ -12,7 +12,6 @@ const meta = preview.meta({
         children: 'View project',
         variant: 'primary',
         size: 'md',
-        onClick: fn(), // shows clicks in the Actions panel
     },
     argTypes: {
         variant: { control: 'inline-radio', options: ['primary', 'secondary'] },
@@ -23,11 +22,18 @@ const meta = preview.meta({
 });
 
 // ── Variants and props ──────────────────────────────
-export const Primary = meta.story({
-    // Also a test: clicking the button calls onClick
-    play: async ({ canvas, userEvent, args }) => {
+export const Primary = meta.story({});
+
+// Click test: a plain button with a spy, so TypeScript knows onClick is valid here
+const handleClick = fn();
+
+export const ClickCallsOnClick = meta.story({
+    name: 'Click (calls onClick)',
+    render: () => <Button onClick={handleClick}>View project</Button>,
+    play: async ({ canvas, userEvent }) => {
+        handleClick.mockClear(); // reset if the story re-runs
         await userEvent.click(canvas.getByRole('button'));
-        await expect(args.onClick).toHaveBeenCalledOnce();
+        await expect(handleClick).toHaveBeenCalledOnce();
     },
 });
 
