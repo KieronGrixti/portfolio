@@ -39,7 +39,9 @@ export const submitContact = createAsyncThunk<
             await sendContactMessage(values);
         } catch (error) {
             return rejectWithValue(
-                error instanceof Error ? error.message : 'Something went wrong sending your message',
+                error instanceof Error
+                    ? error.message
+                    : 'Something went wrong sending your message',
             );
         }
     },

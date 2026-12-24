@@ -1,8 +1,7 @@
 import { useEffect, useRef } from 'react';
 import { useAppSelector } from '../../app/hooks';
 
-const prefersReducedMotion = () =>
-    window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+const prefersReducedMotion = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 /*
  * Side effect of the theme state: writes data-theme on <html> (which swaps every

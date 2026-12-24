@@ -1,7 +1,6 @@
 import { useEffect, useState } from 'react';
 
-const prefersReducedMotion = () =>
-    window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+const prefersReducedMotion = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 /*
  * Counts from 0 up to `target` (ease-out) once `start` becomes true.

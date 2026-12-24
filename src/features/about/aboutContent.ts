@@ -39,7 +39,14 @@ export const SKILL_GROUPS: { title: string; skills: string[] }[] = [
     },
     {
         title: 'Also',
-        skills: ['Firebase', 'Python', 'Raspberry Pi & IoT', 'Unity & C#', 'VR / XR', 'Git & GitHub'],
+        skills: [
+            'Firebase',
+            'Python',
+            'Raspberry Pi & IoT',
+            'Unity & C#',
+            'VR / XR',
+            'Git & GitHub',
+        ],
     },
 ];
 

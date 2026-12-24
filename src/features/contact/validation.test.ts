@@ -1,10 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import {
-    LIMITS,
-    sanitiseContactForm,
-    validateContactForm,
-    validateField,
-} from './validation';
+import { LIMITS, sanitiseContactForm, validateContactForm, validateField } from './validation';
 
 const validForm = {
     name: 'Ada Lovelace',

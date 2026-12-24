@@ -58,7 +58,10 @@ describe('loadUiState', () => {
     });
 
     it('ignores invalid or corrupted saved data and falls back to defaults', () => {
-        localStorage.setItem(UI_STORAGE_KEY, JSON.stringify({ themeMode: 'purple', galleryLayout: 42 }));
+        localStorage.setItem(
+            UI_STORAGE_KEY,
+            JSON.stringify({ themeMode: 'purple', galleryLayout: 42 }),
+        );
         expect(loadUiState()).toEqual(lightGrid);
 
         localStorage.setItem(UI_STORAGE_KEY, '{not valid json');

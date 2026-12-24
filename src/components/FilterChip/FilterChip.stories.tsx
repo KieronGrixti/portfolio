@@ -59,7 +59,11 @@ const OPTIONS = [
 const ChipGroupDemo = () => {
     const [selected, setSelected] = useState('All');
     return (
-        <div role="group" aria-label="Filter by type" style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
+        <div
+            role="group"
+            aria-label="Filter by type"
+            style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}
+        >
             {OPTIONS.map((option) => (
                 <FilterChip
                     key={option.label}
@@ -80,7 +84,10 @@ export const FilterGroup = meta.story({
         const designChip = canvas.getByRole('button', { name: /Design/ });
         await userEvent.click(designChip);
         await expect(designChip).toHaveAttribute('aria-pressed', 'true');
-        await expect(canvas.getByRole('button', { name: /All/ })).toHaveAttribute('aria-pressed', 'false');
+        await expect(canvas.getByRole('button', { name: /All/ })).toHaveAttribute(
+            'aria-pressed',
+            'false',
+        );
     },
 });
 

@@ -31,7 +31,10 @@
                     "Playwright end-to-end tests covering filtering and the cart flow"
                 ]
             },
-            { "heading": "Challenges & solutions", "body": "[The hardest problem and how you solved it.]" },
+            {
+                "heading": "Challenges & solutions",
+                "body": "[The hardest problem and how you solved it.]"
+            },
             { "heading": "What I learnt", "body": "[One or two takeaways.]" }
         ]
     },
@@ -55,9 +58,18 @@
         "thumbnail": null,
         "sections": [
             { "heading": "Overview", "body": "[What the landing page presents.]" },
-            { "heading": "How it was built", "body": "[Structure, components and your contributions.]" },
-            { "heading": "Challenges & solutions", "body": "[The hardest problem and how you solved it.]" },
-            { "heading": "What I learnt", "body": "[One or two takeaways, including working in a pair.]" }
+            {
+                "heading": "How it was built",
+                "body": "[Structure, components and your contributions.]"
+            },
+            {
+                "heading": "Challenges & solutions",
+                "body": "[The hardest problem and how you solved it.]"
+            },
+            {
+                "heading": "What I learnt",
+                "body": "[One or two takeaways, including working in a pair.]"
+            }
         ]
     },
     {
@@ -89,7 +101,10 @@
                     "Extra game details pulled from a public PlayStation games API with Axios"
                 ]
             },
-            { "heading": "Challenges & solutions", "body": "[The hardest problem and how you solved it.]" },
+            {
+                "heading": "Challenges & solutions",
+                "body": "[The hardest problem and how you solved it.]"
+            },
             { "heading": "What I learnt", "body": "[One or two takeaways.]" }
         ]
     },
@@ -113,8 +128,14 @@
         "thumbnail": null,
         "sections": [
             { "heading": "Overview", "body": "[What the shop offers.]" },
-            { "heading": "How it was built", "body": "[Components, cart store and Firestore products.]" },
-            { "heading": "Challenges & solutions", "body": "[The hardest problem and how you solved it.]" },
+            {
+                "heading": "How it was built",
+                "body": "[Components, cart store and Firestore products.]"
+            },
+            {
+                "heading": "Challenges & solutions",
+                "body": "[The hardest problem and how you solved it.]"
+            },
             { "heading": "What I learnt", "body": "[One or two takeaways.]" }
         ]
     },
@@ -141,8 +162,14 @@
         "thumbnail": null,
         "sections": [
             { "heading": "Overview", "body": "[The brief and the users it targets.]" },
-            { "heading": "Design process", "body": "[Research, wireframes, visual design, prototyping.]" },
-            { "heading": "Challenges & solutions", "body": "[A design problem and how you solved it.]" },
+            {
+                "heading": "Design process",
+                "body": "[Research, wireframes, visual design, prototyping.]"
+            },
+            {
+                "heading": "Challenges & solutions",
+                "body": "[A design problem and how you solved it.]"
+            },
             { "heading": "What I learnt", "body": "[One or two takeaways.]" }
         ]
     },
@@ -158,7 +185,15 @@
         "role": "Solo developer and maker",
         "timeline": "[timeline]",
         "team": "Solo",
-        "stack": ["Raspberry Pi 4B", "Python", "TensorFlow/Keras", "OpenCV", "MQTT", "Firebase", "Chart.js"],
+        "stack": [
+            "Raspberry Pi 4B",
+            "Python",
+            "TensorFlow/Keras",
+            "OpenCV",
+            "MQTT",
+            "Firebase",
+            "Chart.js"
+        ],
         "links": [
             { "label": "Project report (PDF)", "url": "[report PDF path]", "kind": "pdf" },
             {

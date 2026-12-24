@@ -40,7 +40,9 @@ describe('ThemeToggle', () => {
     });
 
     it('switches back to light on a second click', async () => {
-        const { user, store } = renderWithProviders(<ThemeToggle />, { preloadedState: lightState });
+        const { user, store } = renderWithProviders(<ThemeToggle />, {
+            preloadedState: lightState,
+        });
         const button = screen.getByRole('button');
 
         await user.click(button);
@@ -50,7 +52,9 @@ describe('ThemeToggle', () => {
     });
 
     it('works with the keyboard (Enter and Space)', async () => {
-        const { user, store } = renderWithProviders(<ThemeToggle />, { preloadedState: lightState });
+        const { user, store } = renderWithProviders(<ThemeToggle />, {
+            preloadedState: lightState,
+        });
 
         await user.tab(); // focus the button
         await user.keyboard('{Enter}');

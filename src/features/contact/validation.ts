@@ -34,7 +34,10 @@ export const sanitiseContactForm = (values: ContactFormValues): ContactFormValue
 });
 
 // VALIDATION: returns an error message, or undefined if the value is fine
-export const validateField = (field: keyof ContactFormValues, rawValue: string): string | undefined => {
+export const validateField = (
+    field: keyof ContactFormValues,
+    rawValue: string,
+): string | undefined => {
     const value = rawValue.trim();
 
     switch (field) {
@@ -44,7 +47,8 @@ export const validateField = (field: keyof ContactFormValues, rawValue: string):
             break;
         case 'email':
             if (value.length === 0) return 'Please enter your email address.';
-            if (!EMAIL_PATTERN.test(value)) return 'Please enter a valid email address, e.g. name@example.com.';
+            if (!EMAIL_PATTERN.test(value))
+                return 'Please enter a valid email address, e.g. name@example.com.';
             break;
         case 'subject':
             if (value.length === 0) return 'Please add a subject.';

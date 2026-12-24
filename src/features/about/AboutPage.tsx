@@ -57,7 +57,11 @@ const AboutPage: React.FC = () => {
             {/* Skills on the grey band */}
             <section className={styles.skills} aria-labelledby="skills-title">
                 <div className="container">
-                    <SectionHeading id="skills-title" eyebrow="01 / toolkit" title="Skills & tools" />
+                    <SectionHeading
+                        id="skills-title"
+                        eyebrow="01 / toolkit"
+                        title="Skills & tools"
+                    />
                     <ul className={styles.skillGrid}>
                         {SKILL_GROUPS.map((group) => (
                             <li key={group.title} className={styles.skillGroup}>

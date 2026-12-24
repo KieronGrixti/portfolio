@@ -24,7 +24,6 @@ const ThemeToggle: React.FC = () => {
                     <DarkModeOutlinedIcon fontSize="small" />
                 )}
             </span>
-
         </button>
     );
 };

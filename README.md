@@ -8,16 +8,16 @@ A React + TypeScript single-page app using Redux Toolkit, React Router and Story
 
 ## Tech stack and versions
 
-| Tool | Version |
-| --- | --- |
-| React / React DOM | 19.3.1 |
-| TypeScript | 6.0.3 |
-| Vite (build tool) | 8.4.4 |
-| @vitejs/plugin-react | 6.3.1 |
-| Redux Toolkit | 2.16.0 |
-| React Router (react-router-dom) | 7.18.8 |
-| Storybook | 11.0.7 |
-| Vitest | 5.1.2 |
+| Tool                            | Version |
+| ------------------------------- | ------- |
+| React / React DOM               | 19.3.1  |
+| TypeScript                      | 6.0.3   |
+| Vite (build tool)               | 8.4.4   |
+| @vitejs/plugin-react            | 6.3.1   |
+| Redux Toolkit                   | 2.16.0  |
+| React Router (react-router-dom) | 7.18.8  |
+| Storybook                       | 11.0.7  |
+| Vitest                          | 5.1.2   |
 
 Styling uses **CSS Modules** with **MUI icons** (imported per icon to keep the bundle small).
 
@@ -34,7 +34,7 @@ Task 7 performance comparisons measure only manual changes.
 export default defineConfig({
     plugins: [react()], // no reactCompilerPreset / babel plugin
     // ...
-})
+});
 ```
 
 **Note on the starter template:** the brief's `react-ts-swc` template is no longer offered by

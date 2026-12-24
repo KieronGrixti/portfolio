@@ -24,7 +24,10 @@ const ErrorFallback: React.FC<ErrorFallbackProps> = ({ error }) => {
             </span>
             <p className={styles.label}>// something broke</p>
             <h1 className={styles.title}>
-                Something went wrong<span className={styles.dot} aria-hidden="true">.</span>
+                Something went wrong
+                <span className={styles.dot} aria-hidden="true">
+                    .
+                </span>
             </h1>
             <p className={styles.text}>
                 This page didn't load properly. It's usually a network hiccup, so reloading should
