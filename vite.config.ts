@@ -19,8 +19,31 @@ import { playwright } from '@vitest/browser-playwright';
 export default defineConfig({
     plugins: [react()],
     test: {
+        // Coverage report: npm run test:coverage (unit tests only)
+        coverage: {
+            provider: 'v8',
+            include: ['src/**/*.{ts,tsx}'],
+            exclude: [
+                'src/**/*.stories.tsx',
+                'src/stories/**',
+                'src/test/**',
+                'src/main.tsx',
+                'src/**/*.d.ts',
+            ],
+        },
         projects: [
             {
+                // Unit, component and integration tests: fast, in jsdom (a fake browser in Node)
+                extends: true,
+                test: {
+                    name: 'unit',
+                    environment: 'jsdom',
+                    include: ['src/**/*.test.{ts,tsx}'],
+                    setupFiles: ['./src/test/setup.ts'],
+                },
+            },
+            {
+                // Storybook stories run as tests in a real (headless) Chromium browser
                 extends: true,
                 plugins: [
                     // The plugin will run tests for the stories defined in your Storybook config
