@@ -22,7 +22,7 @@ const ProjectNotFound: React.FC<ProjectNotFoundProps> = ({ projectId }) => {
 
             <p className={styles.label}>// /projects/{projectId}</p>
             <h1 className={styles.title}>
-                Project not found<span className={styles.dot}>.</span>
+                Project not found<span className={styles.dot} aria-hidden="true">.</span>
             </h1>
             <p className={styles.text}>
                 There's no project at this address. It may have been renamed or removed.

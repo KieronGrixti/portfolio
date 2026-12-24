@@ -19,7 +19,7 @@ const HomePage: React.FC = () => {
                     <div className={styles.heroText}>
                         <p className={styles.eyebrow}>// hi, I'm</p>
                         <h1 id="hero-title" className={styles.name}>
-                            Kieron Grixti<span className={styles.dot}>.</span>
+                            Kieron Grixti<span className={styles.dot} aria-hidden="true">.</span>
                         </h1>
                         <p className={styles.role}>{HERO.role}</p>
                         <p className={styles.bio}>{HERO.bio}</p>

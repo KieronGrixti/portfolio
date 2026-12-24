@@ -11,7 +11,7 @@ const NotFoundPage: React.FC = () => {
             <div className={styles.text}>
                 <p className={styles.eyebrow}>// error 404</p>
                 <h1 id="not-found-title" className={styles.title}>
-                    This page wandered off<span className={styles.dot}>.</span>
+                    This page wandered off<span className={styles.dot} aria-hidden="true">.</span>
                 </h1>
                 <p className={styles.description}>
                     The link may be broken or the page may have moved. Try one of these instead.
