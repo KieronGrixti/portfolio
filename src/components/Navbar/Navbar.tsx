@@ -106,23 +106,25 @@ const Navbar: React.FC = () => {
                         </button>
                     </div>
 
-                    <ul className={styles.mobileLinks}>
-                        {NAV_ITEMS.map((item, index) => (
-                            <li key={item.to}>
-                                <NavLink
-                                    to={item.to}
-                                    end={item.end}
-                                    className={styles.mobileLink}
-                                    onClick={closeMenu}
-                                >
-                                    <span className={styles.index}>
-                                        {String(index + 1).padStart(2, '0')}
-                                    </span>
-                                    {item.label}
-                                </NavLink>
-                            </li>
-                        ))}
-                    </ul>
+                    <nav aria-label="Mobile">
+                        <ul className={styles.mobileLinks}>
+                            {NAV_ITEMS.map((item, index) => (
+                                <li key={item.to}>
+                                    <NavLink
+                                        to={item.to}
+                                        end={item.end}
+                                        className={styles.mobileLink}
+                                        onClick={closeMenu}
+                                    >
+                                        <span className={styles.index}>
+                                            {String(index + 1).padStart(2, '0')}
+                                        </span>
+                                        {item.label}
+                                    </NavLink>
+                                </li>
+                            ))}
+                        </ul>
+                    </nav>
 
                     <a href="/resume.pdf" download className={styles.mobileResume}>
                         Download resume <DownloadRoundedIcon fontSize="small" />
