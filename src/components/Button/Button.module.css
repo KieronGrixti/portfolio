@@ -96,4 +96,8 @@
     .endIcon {
         transition: none;
     }
+
+    .button:hover .endIcon {
+        transform: none;
+    }
 }
