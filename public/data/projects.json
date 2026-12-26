@@ -13,8 +13,8 @@
         "team": "Solo",
         "stack": ["Next.js", "React", "TypeScript", "Tailwind CSS", "Playwright"],
         "links": [
-            { "label": "Live site", "url": "[live URL]", "kind": "live" },
-            { "label": "Source code", "url": "[GitHub URL]", "kind": "source" }
+            { "label": "Live site", "url": "https://hot-wheels-store-zeta.vercel.app", "kind": "live" },
+            { "label": "Source code", "url": "https://github.com/KieronGrixti/hot-wheels-store", "kind": "source" }
         ],
         "thumbnail": null,
         "sections": [
@@ -52,8 +52,8 @@
         "team": "Team of 2",
         "stack": ["React", "[other tools]"],
         "links": [
-            { "label": "Live site", "url": "[live URL]", "kind": "live" },
-            { "label": "Source code", "url": "[GitHub URL]", "kind": "source" }
+            { "label": "Live site", "url": "https://tournament-elements.vercel.app", "kind": "live" },
+            { "label": "Source code", "url": "https://github.com/KieronGrixti/TournamentElements", "kind": "source" }
         ],
         "thumbnail": null,
         "sections": [
@@ -87,7 +87,7 @@
         "stack": ["Vue 3", "Pinia", "Vue Router", "Tailwind CSS", "Firebase", "Vuelidate", "Axios"],
         "links": [
             { "label": "Live site", "url": "https://the-game-vault-dd91c.web.app", "kind": "live" },
-            { "label": "Source code", "url": "[GitHub URL]", "kind": "source" }
+            { "label": "Source code", "url": "https://github.com/KieronGrixti/the-game-vault", "kind": "source" }
         ],
         "thumbnail": null,
         "sections": [
@@ -122,8 +122,8 @@
         "team": "Solo",
         "stack": ["Vue 3", "Vite", "Firebase"],
         "links": [
-            { "label": "Live site", "url": "[live URL]", "kind": "live" },
-            { "label": "Source code", "url": "[GitHub URL]", "kind": "source" }
+            { "label": "Live site", "url": "https://jersey-shop-d3993.web.app", "kind": "live" },
+            { "label": "Source code", "url": "https://github.com/KieronGrixti/jersey-shop", "kind": "source" }
         ],
         "thumbnail": null,
         "sections": [
@@ -195,12 +195,13 @@
             "Chart.js"
         ],
         "links": [
-            { "label": "Project report (PDF)", "url": "[report PDF path]", "kind": "pdf" },
+            { "label": "Project report (PDF)", "url": "/docs/smart-clothes-folding-report.pdf", "kind": "pdf" },
             {
                 "label": "Dashboard (needs the device running for live data)",
                 "url": "https://smartclothessystem.web.app",
                 "kind": "live"
-            }
+            },
+            { "label": "Source code", "url": "https://github.com/KieronGrixti/smart-clothes-folding-system", "kind": "source" }
         ],
         "thumbnail": null,
         "sections": [
