@@ -44,7 +44,6 @@ const ProjectDetail: React.FC<ProjectDetailProps> = ({ project, previous, next }
 
     const meta = [
         { label: 'Role', value: project.role },
-        { label: 'Timeline', value: project.timeline },
         { label: 'Team', value: project.team },
         { label: 'Type', value: project.typeLabel },
     ];

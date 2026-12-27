@@ -19,7 +19,6 @@ const sampleProject: Project = {
     summary: 'An online shop with a cart, filters and a checkout flow.',
     description: 'A sample project used in Storybook.',
     role: 'Front-end developer',
-    timeline: '6 weeks',
     team: 'Solo',
     stack: ['React', 'TypeScript', 'Redux Toolkit', 'Vite'],
     links: [],

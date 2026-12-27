@@ -9,7 +9,6 @@
         "summary": "A die-cast car shop with filtering, product pages and a cart.",
         "description": "An online store for Hot Wheels cars built with Next.js and TypeScript, with a filterable shop, product detail pages with colour swatches, and a cart with toast notifications. End-to-end tested with Playwright.",
         "role": "Solo developer",
-        "timeline": "[e.g. 4 weeks, 2026]",
         "team": "Solo",
         "stack": ["Next.js", "React", "TypeScript", "Tailwind CSS", "Playwright"],
         "links": [
@@ -48,7 +47,6 @@
         "summary": "Landing page for a fictional elemental fighting game.",
         "description": "[Two or three sentences about the game landing page and what it showcases.]",
         "role": "[Your part of the work]",
-        "timeline": "[timeline]",
         "team": "Team of 2",
         "stack": ["React", "[other tools]"],
         "links": [
@@ -82,7 +80,6 @@
         "summary": "A store for second-hand games and consoles, with accounts and an admin panel.",
         "description": "A Vue 3 shop for pre-owned games and consoles. Visitors can browse, register and check out; an admin page manages stock and orders in real time through Firebase.",
         "role": "Solo developer",
-        "timeline": "[timeline]",
         "team": "Solo",
         "stack": ["Vue 3", "Pinia", "Vue Router", "Tailwind CSS", "Firebase", "Vuelidate", "Axios"],
         "links": [
@@ -118,7 +115,6 @@
         "summary": "An online shop for football jerseys with a cart and checkout.",
         "description": "[Two or three sentences about the jersey shop.]",
         "role": "Solo developer",
-        "timeline": "[timeline]",
         "team": "Solo",
         "stack": ["Vue 3", "Vite", "Firebase"],
         "links": [
@@ -149,7 +145,6 @@
         "summary": "A Figma prototype for an online shoe shop.",
         "description": "[Two or three sentences about the design goals and the prototype.]",
         "role": "UI/UX designer",
-        "timeline": "[timeline]",
         "team": "Solo",
         "stack": ["Figma", "Prototyping"],
         "links": [
@@ -183,7 +178,6 @@
         "summary": "A Raspberry Pi machine that recognises and folds clothes, with a live dashboard.",
         "description": "A low-cost IoT system that identifies clothing with a trained image model, checks humidity before folding, folds with servo motors and syncs every fold to a Firebase-backed web dashboard with weather and calendar-based outfit suggestions.",
         "role": "Solo developer and maker",
-        "timeline": "[timeline]",
         "team": "Solo",
         "stack": [
             "Raspberry Pi 4B",
@@ -207,7 +201,7 @@
         "sections": [
             {
                 "heading": "Overview",
-                "body": "Folding laundry is repetitive and easy to put off. This system automates it for students and small households, and helps prepare outfits for upcoming events."
+                "body": "Folding laundry is repetitive and easy to put off, and most automation still needs a lot of manual sorting. This project is a low-cost smart clothes folder for students and small households: a Raspberry Pi recognises four clothing types with a trained image model, checks that the clothes are dry, and folds them with servo motors. Every fold is sent over MQTT to Firebase, where a web dashboard shows live status, folding history and outfit suggestions based on the weather and upcoming calendar events. It works well with lightweight clothing; heavier garments, depending on a stable Wi-Fi connection and moving to a private MQTT broker are the main areas for improvement."
             },
             {
                 "heading": "How it was built",
@@ -223,7 +217,7 @@
                 "heading": "Challenges & solutions",
                 "body": "Misclassification under different lighting was fixed by retraining with images from varied angles and light; a faulty DHT11 sensor was diagnosed with an isolated test script and replaced."
             },
-            { "heading": "What I learnt", "body": "[One or two takeaways.]" }
+            { "heading": "What I learnt", "body": "The biggest thing I learnt was how different technologies can work together to create something much bigger than any one of them on its own. Before this project I had mostly combined a few tools at a time; here, sensors, servo motors, a trained image model, MQTT messaging, a cloud database, two external APIs and a web dashboard all had to talk to each other reliably. Connecting them, and tracking down problems that crossed from one part of the system to another, taught me to think about the whole system rather than just the individual pieces." }
         ]
     }
 ]

@@ -24,7 +24,6 @@ export interface Project {
     summary: string; // one line for cards
     description: string; // two or three sentences for the detail page header
     role: string;
-    timeline: string;
     team: string;
     stack: string[];
     links: ProjectLink[];
