@@ -10,8 +10,8 @@ export const HERO = {
 
 export const STATS: { value: string; label: string }[] = [
     { value: '6', label: 'Projects' },
-    { value: '[N]+', label: 'Technologies' },
-    { value: '[N]', label: 'Years coding' },
+    { value: '1+', label: 'Years in industry' },
+    { value: '4+', label: 'Years at MCAST' },
 ];
 
 // Skills shown in the scrolling marquee on the Home page
