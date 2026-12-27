@@ -16,7 +16,7 @@
             { "label": "Live site", "url": "https://hot-wheels-store-zeta.vercel.app", "kind": "live" },
             { "label": "Source code", "url": "https://github.com/KieronGrixti/hot-wheels-store", "kind": "source" }
         ],
-        "thumbnail": null,
+        "thumbnail": "/images/hot-wheels-store.png",
         "sections": [
             {
                 "heading": "Overview",
@@ -55,7 +55,7 @@
             { "label": "Live site", "url": "https://tournament-elements.vercel.app", "kind": "live" },
             { "label": "Source code", "url": "https://github.com/KieronGrixti/TournamentElements", "kind": "source" }
         ],
-        "thumbnail": null,
+        "thumbnail": "/images/tournament-of-elements.png",
         "sections": [
             { "heading": "Overview", "body": "[What the landing page presents.]" },
             {
@@ -89,7 +89,7 @@
             { "label": "Live site", "url": "https://the-game-vault-dd91c.web.app", "kind": "live" },
             { "label": "Source code", "url": "https://github.com/KieronGrixti/the-game-vault", "kind": "source" }
         ],
-        "thumbnail": null,
+        "thumbnail": "/images/game-vault.png",
         "sections": [
             { "heading": "Overview", "body": "[Who the shop is for and what it offers.]" },
             {
@@ -125,7 +125,7 @@
             { "label": "Live site", "url": "https://jersey-shop-d3993.web.app", "kind": "live" },
             { "label": "Source code", "url": "https://github.com/KieronGrixti/jersey-shop", "kind": "source" }
         ],
-        "thumbnail": null,
+        "thumbnail": "/images/jersey-shop.png",
         "sections": [
             { "heading": "Overview", "body": "[What the shop offers.]" },
             {
@@ -159,7 +159,7 @@
                 "kind": "figma"
             }
         ],
-        "thumbnail": null,
+        "thumbnail": "/images/solestyle.png",
         "sections": [
             { "heading": "Overview", "body": "[The brief and the users it targets.]" },
             {
@@ -203,7 +203,7 @@
             },
             { "label": "Source code", "url": "https://github.com/KieronGrixti/smart-clothes-folding-system", "kind": "source" }
         ],
-        "thumbnail": null,
+        "thumbnail": "/images/smart-clothes-folding.png",
         "sections": [
             {
                 "heading": "Overview",
