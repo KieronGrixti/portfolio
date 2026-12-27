@@ -15,7 +15,7 @@
             { "label": "Live site", "url": "https://hot-wheels-store-zeta.vercel.app", "kind": "live" },
             { "label": "Source code", "url": "https://github.com/KieronGrixti/hot-wheels-store", "kind": "source" }
         ],
-        "thumbnail": "/images/hot-wheels-store.png",
+        "thumbnail": "/images/hot-wheels-store.webp",
         "sections": [
             {
                 "heading": "Overview",
@@ -53,7 +53,7 @@
             { "label": "Live site", "url": "https://tournament-elements.vercel.app", "kind": "live" },
             { "label": "Source code", "url": "https://github.com/KieronGrixti/TournamentElements", "kind": "source" }
         ],
-        "thumbnail": "/images/tournament-of-elements.png",
+        "thumbnail": "/images/tournament-of-elements.webp",
         "sections": [
             { "heading": "Overview", "body": "Tournament of Elements is a landing page for a fictional fighting game where every player masters one element. Kurt Zammit and I built it as a team project for MCAST's Advanced Front-End Development unit. The page presents the world, the elements and their abilities, the game modes and the news, with the goal of making visitors want to join the tournament." },
             {
@@ -87,7 +87,7 @@
             { "label": "Live site", "url": "https://the-game-vault-dd91c.web.app", "kind": "live" },
             { "label": "Source code", "url": "https://github.com/KieronGrixti/the-game-vault", "kind": "source" }
         ],
-        "thumbnail": "/images/game-vault.png",
+        "thumbnail": "/images/game-vault.webp",
         "sections": [
             { "heading": "Overview", "body": "A concept shop for buying pre-owned PlayStation games and consoles at lower prices, built for MCAST's Client Side Scripting unit. Visitors can browse and filter games by console, view details, register with a profile picture and check out, while an admin account manages stock and sees every order and user in real time. It's an academic project: no real products are sold, and it isn't affiliated with Sony, PlayStation or any game publisher." },
             {
@@ -122,7 +122,7 @@
             { "label": "Live site", "url": "https://jersey-shop-d3993.web.app", "kind": "live" },
             { "label": "Source code", "url": "https://github.com/KieronGrixti/jersey-shop", "kind": "source" }
         ],
-        "thumbnail": "/images/jersey-shop.png",
+        "thumbnail": "/images/jersey-shop.webp",
         "sections": [
             { "heading": "Overview", "body": "A concept online store for football jerseys, built for MCAST's Client Side Scripting unit. Fans can browse kits from top clubs, search or filter by team, pick a size and check out. It's an academic project: no real products are sold, and it isn't affiliated with any football club, league or kit manufacturer." },
             {
@@ -156,7 +156,7 @@
                 "kind": "figma"
             }
         ],
-        "thumbnail": "/images/solestyle.png",
+        "thumbnail": "/images/solestyle.webp",
         "sections": [
             { "heading": "Overview", "body": "SoleStyle is a concept shoe store designed for MCAST's UX/UI Design unit, aimed at anyone shopping for shoes who wants to find the right pair quickly. The prototype covers the Recommended, Men, Women and Kids pages, sign-up, the cart and checkout. It's an academic design project: brand names and product images belong to their respective owners." },
             {
@@ -199,7 +199,7 @@
             },
             { "label": "Source code", "url": "https://github.com/KieronGrixti/smart-clothes-folding-system", "kind": "source" }
         ],
-        "thumbnail": "/images/smart-clothes-folding.png",
+        "thumbnail": "/images/smart-clothes-folding.webp",
         "sections": [
             {
                 "heading": "Overview",

@@ -6,6 +6,7 @@ import Button from '../../../components/Button/Button';
 import Tag from '../../../components/Tag/Tag';
 import type { Project, ProjectLink } from '../../../types/project';
 import styles from './ProjectDetail.module.css';
+import { DETAIL_IMAGE_SIZES, getSrcSet } from '../../../utils/images';
 
 interface ProjectDetailProps {
     project: Project;
@@ -89,9 +90,13 @@ const ProjectDetail: React.FC<ProjectDetailProps> = ({ project, previous, next }
                     {project.thumbnail ? (
                         <img
                             src={project.thumbnail}
+                            srcSet={getSrcSet(project.thumbnail)}
+                            sizes={DETAIL_IMAGE_SIZES}
                             alt={`Screenshot of ${project.title}`}
                             width={1600}
                             height={1000}
+                            fetchPriority="high" // the main image of the page: load it first
+                            decoding="async"
                             className={styles.image}
                         />
                     ) : (

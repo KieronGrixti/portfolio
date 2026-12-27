@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import Tag from '../../../components/Tag/Tag';
 import type { Project } from '../../../types/project';
 import styles from './ProjectCard.module.css';
+import { CARD_IMAGE_SIZES, getSrcSet } from '../../../utils/images';
 
 interface ProjectCardProps {
     project: Project;
@@ -25,10 +26,13 @@ const ProjectCard: React.FC<ProjectCardProps> = ({
                 {project.thumbnail ? (
                     <img
                         src={project.thumbnail}
+                        srcSet={getSrcSet(project.thumbnail)}
+                        sizes={CARD_IMAGE_SIZES}
                         alt="" // decorative here: the title already names the project
                         width={640}
                         height={400}
                         loading="lazy"
+                        decoding="async"
                         className={styles.image}
                     />
                 ) : (
