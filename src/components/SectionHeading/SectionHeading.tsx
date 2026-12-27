@@ -1,4 +1,4 @@
-import type { ReactNode } from 'react';
+import { memo, type ReactNode } from 'react';
 import styles from './SectionHeading.module.css';
 
 interface SectionHeadingProps {
@@ -37,4 +37,6 @@ const SectionHeading: React.FC<SectionHeadingProps> = ({
     );
 };
 
-export default SectionHeading;
+// Task 7 optimisation: the heading's text props rarely change, so skip
+// re-rendering it when its parent page re-renders (e.g. while searching).
+export default memo(SectionHeading);

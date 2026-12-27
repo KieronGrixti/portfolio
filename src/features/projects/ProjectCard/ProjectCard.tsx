@@ -1,3 +1,4 @@
+import { memo } from 'react';
 import { Link } from 'react-router-dom';
 import Tag from '../../../components/Tag/Tag';
 import type { Project } from '../../../types/project';
@@ -60,4 +61,7 @@ const ProjectCard: React.FC<ProjectCardProps> = ({
     );
 };
 
-export default ProjectCard;
+// Task 7 optimisation: skip re-rendering a card when its props haven't changed.
+// Typing in the search re-renders ProjectsPage, but each card's `project` object
+// comes unchanged from the memoised selector, so the cards can be skipped.
+export default memo(ProjectCard);
