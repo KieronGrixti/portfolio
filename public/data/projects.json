@@ -12,8 +12,16 @@
         "team": "Solo",
         "stack": ["Next.js", "React", "TypeScript", "Tailwind CSS", "Playwright", "Agentic coding"],
         "links": [
-            { "label": "Live site", "url": "https://hot-wheels-store-zeta.vercel.app", "kind": "live" },
-            { "label": "Source code", "url": "https://github.com/KieronGrixti/hot-wheels-store", "kind": "source" }
+            {
+                "label": "Live site",
+                "url": "https://hot-wheels-store-zeta.vercel.app",
+                "kind": "live"
+            },
+            {
+                "label": "Source code",
+                "url": "https://github.com/KieronGrixti/hot-wheels-store",
+                "kind": "source"
+            }
         ],
         "thumbnail": "/images/hot-wheels-store.webp",
         "sections": [
@@ -34,7 +42,10 @@
                 "heading": "Challenges & solutions",
                 "body": "This was my first project built with agentic coding, so a big part of the work was guiding the AI agent clearly and checking everything it produced. Along the way I fixed product cards that didn't open their detail pages, kept one cart in sync across every page with a shared React Context and useReducer, and cleaned up product images that sat on grey backgrounds or showed the wrong car in the toast notification. To make sure the main journeys really worked, I added Playwright tests covering filtering and the full cart flow."
             },
-            { "heading": "What I learnt", "body": "Agentic coding changed how I work: instead of writing every line myself, I planned features, broke them into clear tasks for the agent, and reviewed and corrected its output. I learnt that the agent is only as good as the instructions and checks around it, which is why end-to-end tests became essential for confirming the store actually behaved the way I intended. It also showed me how much Next.js handles for you, from file-based routing to product pages generated at build time." }
+            {
+                "heading": "What I learnt",
+                "body": "Agentic coding changed how I work: instead of writing every line myself, I planned features, broke them into clear tasks for the agent, and reviewed and corrected its output. I learnt that the agent is only as good as the instructions and checks around it, which is why end-to-end tests became essential for confirming the store actually behaved the way I intended. It also showed me how much Next.js handles for you, from file-based routing to product pages generated at build time."
+            }
         ]
     },
     {
@@ -50,16 +61,32 @@
         "team": "Team of 2",
         "stack": ["React", "TypeScript", "Vite"],
         "links": [
-            { "label": "Live site", "url": "https://tournament-elements.vercel.app", "kind": "live" },
-            { "label": "Source code", "url": "https://github.com/KieronGrixti/TournamentElements", "kind": "source" }
+            {
+                "label": "Live site",
+                "url": "https://tournament-elements.vercel.app",
+                "kind": "live"
+            },
+            {
+                "label": "Source code",
+                "url": "https://github.com/KieronGrixti/TournamentElements",
+                "kind": "source"
+            }
         ],
         "thumbnail": "/images/tournament-of-elements.webp",
         "sections": [
-            { "heading": "Overview", "body": "Tournament of Elements is a landing page for a fictional fighting game where every player masters one element. Kurt Zammit and I built it as a team project for MCAST's Advanced Front-End Development unit. The page presents the world, the elements and their abilities, the game modes and the news, with the goal of making visitors want to join the tournament." },
+            {
+                "heading": "Overview",
+                "body": "Tournament of Elements is a landing page for a fictional fighting game where every player masters one element. Kurt Zammit and I built it as a team project for MCAST's Advanced Front-End Development unit. The page presents the world, the elements and their abilities, the game modes and the news, with the goal of making visitors want to join the tournament."
+            },
             {
                 "heading": "How it was built",
                 "body": "Built with React and TypeScript on Vite, with each part of the page as its own component. Kurt and I shared the development evenly; my main focus was the design and planning side.",
-                "bullets": ["Drafts and mock-ups to plan the layout and art direction before any code", "Gathering and preparing the visual assets: character art, backgrounds and icons", "Section components for the hero, elements, game modes and news", "Splitting the work into tasks and coordinating it between us, sharing the project-manager role with Kurt"]
+                "bullets": [
+                    "Drafts and mock-ups to plan the layout and art direction before any code",
+                    "Gathering and preparing the visual assets: character art, backgrounds and icons",
+                    "Section components for the hero, elements, game modes and news",
+                    "Splitting the work into tasks and coordinating it between us, sharing the project-manager role with Kurt"
+                ]
             },
             {
                 "heading": "Challenges & solutions",
@@ -85,11 +112,18 @@
         "stack": ["Vue 3", "Pinia", "Vue Router", "Tailwind CSS", "Firebase", "Vuelidate", "Axios"],
         "links": [
             { "label": "Live site", "url": "https://the-game-vault-dd91c.web.app", "kind": "live" },
-            { "label": "Source code", "url": "https://github.com/KieronGrixti/the-game-vault", "kind": "source" }
+            {
+                "label": "Source code",
+                "url": "https://github.com/KieronGrixti/the-game-vault",
+                "kind": "source"
+            }
         ],
         "thumbnail": "/images/game-vault.webp",
         "sections": [
-            { "heading": "Overview", "body": "A concept shop for buying pre-owned PlayStation games and consoles at lower prices, built for MCAST's Client Side Scripting unit. Visitors can browse and filter games by console, view details, register with a profile picture and check out, while an admin account manages stock and sees every order and user in real time. It's an academic project: no real products are sold, and it isn't affiliated with Sony, PlayStation or any game publisher." },
+            {
+                "heading": "Overview",
+                "body": "A concept shop for buying pre-owned PlayStation games and consoles at lower prices, built for MCAST's Client Side Scripting unit. Visitors can browse and filter games by console, view details, register with a profile picture and check out, while an admin account manages stock and sees every order and user in real time. It's an academic project: no real products are sold, and it isn't affiliated with Sony, PlayStation or any game publisher."
+            },
             {
                 "heading": "How it was built",
                 "body": "Vue 3 with Pinia stores for auth, cart and products, backed by Firestore and Firebase Authentication.",
@@ -103,7 +137,10 @@
                 "heading": "Challenges & solutions",
                 "body": "The public PlayStation games API names games differently from my shop, so extra details wouldn't line up. I wrote a matching function that pairs titles even when they don't match exactly, so each game page can show the right information. Later, the database's test-mode rules expired and blocked the whole shop; I replaced them with proper role-based rules where anyone can browse, customers can only manage their own cart, and only admins can edit products or see orders."
             },
-            { "heading": "What I learnt", "body": "This project taught me how to build a full app around a real backend: user accounts, roles, live data and an admin side, all managed with Pinia stores. It also showed me that security has to be designed, not left on defaults; when the test-mode rules expired, I replaced them with role-based rules so customers and admins can only do what they should." }
+            {
+                "heading": "What I learnt",
+                "body": "This project taught me how to build a full app around a real backend: user accounts, roles, live data and an admin side, all managed with Pinia stores. It also showed me that security has to be designed, not left on defaults; when the test-mode rules expired, I replaced them with role-based rules so customers and admins can only do what they should."
+            }
         ]
     },
     {
@@ -120,21 +157,36 @@
         "stack": ["Vue 3", "Vue Router", "Bootstrap", "Vite", "Firebase"],
         "links": [
             { "label": "Live site", "url": "https://jersey-shop-d3993.web.app", "kind": "live" },
-            { "label": "Source code", "url": "https://github.com/KieronGrixti/jersey-shop", "kind": "source" }
+            {
+                "label": "Source code",
+                "url": "https://github.com/KieronGrixti/jersey-shop",
+                "kind": "source"
+            }
         ],
         "thumbnail": "/images/jersey-shop.webp",
         "sections": [
-            { "heading": "Overview", "body": "A concept online store for football jerseys, built for MCAST's Client Side Scripting unit. Fans can browse kits from top clubs, search or filter by team, pick a size and check out. It's an academic project: no real products are sold, and it isn't affiliated with any football club, league or kit manufacturer." },
+            {
+                "heading": "Overview",
+                "body": "A concept online store for football jerseys, built for MCAST's Client Side Scripting unit. Fans can browse kits from top clubs, search or filter by team, pick a size and check out. It's an academic project: no real products are sold, and it isn't affiliated with any football club, league or kit manufacturer."
+            },
             {
                 "heading": "How it was built",
                 "body": "Built with Vue 3 and Vue Router, styled with Bootstrap, with the jersey catalogue stored in Cloud Firestore.",
-                "bullets": ["Product list with live search and a team filter built automatically from the jerseys in the database", "A cart store that keeps the same jersey in different sizes as separate items", "An admin form with validation to add, edit and delete jerseys in Firestore", "A checkout form with field-by-field validation and an order summary"]
+                "bullets": [
+                    "Product list with live search and a team filter built automatically from the jerseys in the database",
+                    "A cart store that keeps the same jersey in different sizes as separate items",
+                    "An admin form with validation to add, edit and delete jerseys in Firestore",
+                    "A checkout form with field-by-field validation and an order summary"
+                ]
             },
             {
                 "heading": "Challenges & solutions",
                 "body": "Sizes made the cart trickier than expected: the same jersey in M and L has to appear as two separate lines, while adding the same size again should only increase the quantity, so the cart matches items by both jersey and size. Later, the original Firebase project was gone, so I recreated it, re-added the jerseys and set read-only security rules so visitors can browse the shop but can't change it."
             },
-            { "heading": "What I learnt", "body": "This project taught me how components, routing and a shared store fit together in Vue, and how to connect a front end to a real database with full create, read, update and delete. Rebuilding its Firebase project later also showed me why keeping configuration in environment variables pays off: moving to a new project only meant changing one file." }
+            {
+                "heading": "What I learnt",
+                "body": "This project taught me how components, routing and a shared store fit together in Vue, and how to connect a front end to a real database with full create, read, update and delete. Rebuilding its Firebase project later also showed me why keeping configuration in environment variables pays off: moving to a new project only meant changing one file."
+            }
         ]
     },
     {
@@ -158,7 +210,10 @@
         ],
         "thumbnail": "/images/solestyle.webp",
         "sections": [
-            { "heading": "Overview", "body": "SoleStyle is a concept shoe store designed for MCAST's UX/UI Design unit, aimed at anyone shopping for shoes who wants to find the right pair quickly. The prototype covers the Recommended, Men, Women and Kids pages, sign-up, the cart and checkout. It's an academic design project: brand names and product images belong to their respective owners." },
+            {
+                "heading": "Overview",
+                "body": "SoleStyle is a concept shoe store designed for MCAST's UX/UI Design unit, aimed at anyone shopping for shoes who wants to find the right pair quickly. The prototype covers the Recommended, Men, Women and Kids pages, sign-up, the cart and checkout. It's an academic design project: brand names and product images belong to their respective owners."
+            },
             {
                 "heading": "Design process",
                 "body": "I started with wireframes to plan the layout and flow of each page before thinking about visuals. Once the structure worked, I built high-fidelity screens with a fixed colour palette and turned them into a clickable prototype, linking the screens together so the whole journey can be tried from browsing to checkout."
@@ -167,7 +222,10 @@
                 "heading": "Challenges & solutions",
                 "body": "The biggest challenge was keeping the design simple instead of overcomplicating it, especially with so many filters and categories to fit in. I was also still fairly new to Figma, so I focused on a clean, consistent layout, grouping the filters in one sidebar and keeping every page built from the same few elements."
             },
-            { "heading": "What I learnt", "body": "This project showed me how important wireframing is: planning the structure first made the high-fidelity design much faster and more focused. I also learnt the value of choosing a colour palette at the start and sticking to it, which kept every screen consistent and made the design feel like one brand." }
+            {
+                "heading": "What I learnt",
+                "body": "This project showed me how important wireframing is: planning the structure first made the high-fidelity design much faster and more focused. I also learnt the value of choosing a colour palette at the start and sticking to it, which kept every screen consistent and made the design feel like one brand."
+            }
         ]
     },
     {
@@ -191,13 +249,21 @@
             "Chart.js"
         ],
         "links": [
-            { "label": "Project report (PDF)", "url": "/docs/smart-clothes-folding-report.pdf", "kind": "pdf" },
+            {
+                "label": "Project report (PDF)",
+                "url": "/docs/smart-clothes-folding-report.pdf",
+                "kind": "pdf"
+            },
             {
                 "label": "Dashboard (needs the device running for live data)",
                 "url": "https://smartclothessystem.web.app",
                 "kind": "live"
             },
-            { "label": "Source code", "url": "https://github.com/KieronGrixti/smart-clothes-folding-system", "kind": "source" }
+            {
+                "label": "Source code",
+                "url": "https://github.com/KieronGrixti/smart-clothes-folding-system",
+                "kind": "source"
+            }
         ],
         "thumbnail": "/images/smart-clothes-folding.webp",
         "sections": [
@@ -219,7 +285,10 @@
                 "heading": "Challenges & solutions",
                 "body": "Misclassification under different lighting was fixed by retraining with images from varied angles and light; a faulty DHT11 sensor was diagnosed with an isolated test script and replaced."
             },
-            { "heading": "What I learnt", "body": "The biggest thing I learnt was how different technologies can work together to create something much bigger than any one of them on its own. Before this project I had mostly combined a few tools at a time; here, sensors, servo motors, a trained image model, MQTT messaging, a cloud database, two external APIs and a web dashboard all had to talk to each other reliably. Connecting them, and tracking down problems that crossed from one part of the system to another, taught me to think about the whole system rather than just the individual pieces." }
+            {
+                "heading": "What I learnt",
+                "body": "The biggest thing I learnt was how different technologies can work together to create something much bigger than any one of them on its own. Before this project I had mostly combined a few tools at a time; here, sensors, servo motors, a trained image model, MQTT messaging, a cloud database, two external APIs and a web dashboard all had to talk to each other reliably. Connecting them, and tracking down problems that crossed from one part of the system to another, taught me to think about the whole system rather than just the individual pieces."
+            }
         ]
     }
 ]

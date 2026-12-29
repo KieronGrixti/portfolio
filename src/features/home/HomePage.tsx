@@ -77,7 +77,9 @@ const HomePage: React.FC = () => {
                             <h2 id="cta-title" className={styles.ctaTitle}>
                                 Have a role or project in mind<span className={styles.dot}>?</span>
                             </h2>
-                            <p>I'm open to full-time roles in front-end development and UI design.</p>
+                            <p>
+                                I'm open to full-time roles in front-end development and UI design.
+                            </p>
                         </div>
                         <Button to="/contact" size="lg" endIcon={arrow}>
                             Let's talk

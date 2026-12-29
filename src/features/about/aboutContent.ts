@@ -82,7 +82,7 @@ export const TIMELINE: TimelineEntry[] = [
         title: 'Junior Tech Support',
         place: 'O|tech',
         description:
-            "Started as an apprentice and stayed on alongside my degree: part-time during term, full-time in summer. I test new projects before and after launch, check that production runs smoothly, and give feedback through checklists and documentation. I also monitor dashboards to spot issues early and log them in Asana for the developers to fix.",
+            'Started as an apprentice and stayed on alongside my degree: part-time during term, full-time in summer. I test new projects before and after launch, check that production runs smoothly, and give feedback through checklists and documentation. I also monitor dashboards to spot issues early and log them in Asana for the developers to fix.',
     },
     {
         period: '2024',
