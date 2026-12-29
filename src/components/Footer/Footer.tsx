@@ -18,10 +18,9 @@ const Footer: React.FC = () => {
                             View source
                         </a>
                     </li>
-                    {/* TODO (Phase 0 content): replace with your real LinkedIn URL and email */}
                     <li>
                         <a
-                            href="https://www.linkedin.com/"
+                            href={CONTACT_LINKS.linkedin}
                             target="_blank"
                             rel="noopener noreferrer"
                         >
